@@ -8,9 +8,7 @@
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 [![Open in GitHub Codespaces](https://img.shields.io/badge/open%20in-Codespaces-24292f?logo=github)](https://codespaces.new/ggbetz/caa-google-vs-oracle-2010)
 [![Built with argunauts-starter](https://img.shields.io/badge/built%20with-argunauts--starter-6f42c1)](https://github.com/debatelab/argunauts-starter)
-<!-- TODO after the run: add the argunauts-atlas badge, e.g.
-[![View in argunauts-atlas](https://img.shields.io/badge/view_in-argunauts--atlas-3e8eaf)](https://debatelab.github.io/argunauts-atlas/caa/<SHOWCASE_ID>/)
--->
+[![View in argunauts-atlas](https://img.shields.io/badge/view_in-argunauts--atlas-3e8eaf)](https://debatelab.github.io/argunauts-atlas/caa/ggbetz-caa-google-vs-oracle-2010-showcase-1/)
 
 </div>
 
@@ -74,12 +72,6 @@ Known weaknesses, measured against the spec (mostly found by the [benchmark judg
 - **Footnotes and order terms** are left out or kept in comments, which the spec allows for auxiliary material.
 - **Smaller misreadings:** a provisional Dalvik premise in the vagueness charge, and "dates" in the synopsis's version of the requested order.
 
-<!-- TODO after the run: render the map and add it here, e.g.
-[![Argument map of Google's motion to dismiss Count VIII](docs/assets/argument-map.png)](docs/assets/argument-map.png)
-
-*Argument map rendered from [`work/reconstructions/main.argdown`](work/reconstructions/main.argdown), the map with the reconstructions folded in. Dark nodes are arguments, white nodes claims; green arrows are supports, red arrows attacks.*
--->
-
 </details>
 
 <details>
@@ -101,6 +93,10 @@ Relation to the *systematic* profile:
 - **Caveats.** The judge differs from the benchmark's, the 2-or-3 boundary is rubric-dependent, it is a single run, and the GLM answers are unseen. The found/missed split is more robust than the totals.
 
 </details>
+
+[![Argument map of Google's Motion to Dismiss Count VIII](docs/assets/argument-map.png)](docs/assets/argument-map.png)
+
+*Argument map rendered from [`work/reconstructions/main.argdown`](work/reconstructions/main.argdown). Filled nodes are arguments (orange: dismissal; purple: Rule 12(e) alternative), white nodes claims; all arrows are supports.*
 
 **Licence note.** The corpus is a public court filing written by Google's counsel and obtained from Dockets.Justia.com. It is not covered by this repository's AGPL-3.0 licence. Showcase bundles attached to this repository's GitHub releases (the analysis in `work/` and the run logs in `runs/`) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), except for the corpus text they quote, which remains under its original terms.
 
