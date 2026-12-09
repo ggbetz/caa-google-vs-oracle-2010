@@ -1,6 +1,6 @@
 ---
 title: Reconstruction Requirements Specification (RRS)
-subtitle: "Project: <PROJECT_TITLE>"
+subtitle: "Project: Oracle v. Google (N.D. Cal., 2010) — CAA of Google's Motion to Dismiss Count VIII"
 owner: governance-steward
 profile: systematic
 formalize: selected  # selected | all — see "Normative Rationality Standard"
@@ -8,15 +8,7 @@ approve_breaking_changes: false  # true: breaking changes wait for principal app
 screening: {enabled: true}  # screens run in review via just all-screen (RFC 0012)
 ---
 
-<!--
-This boilerplate is a complete, valid specification (the "systematic"
-profile) — the project runs with it as shipped. To tailor it, run the
-optional onboarding agent before content work starts: it interviews the
-principal (onboard-project skill) and compiles their choices into this
-file and the project charter (work/rfcs/0000-project-charter.md). Once
-content work exists, spec
-changes go through the governance-steward's RFC route instead.
--->
+<!-- Tailored by onboarding; decisions and follow-ups in work/rfcs/0000-project-charter.md. Spec changes go through the governance-steward's RFC route. -->
 
 <!-- FRAMEWORK ZONE (onboarding-immutable): from here to the PROJECT
 SPECIFICATION heading, this file defines the formal framework — artifact
@@ -160,7 +152,8 @@ update them accordingly.
 - Argumentative material related to auxiliary topics may be omitted. 
 
 *Scope of Logical Reconstructions*
-- Main arguments in argument map are logically reconstructed.
+- All arguments and claims that directly support or attack a main/central (root) claim shall be logically reconstructed and formalized.
+- Further main arguments in argument map are logically reconstructed.
 - Auxiliary arguments in map that are judged to be of minor relevance do not have to be reconstructed in standard form.
 
 
@@ -176,7 +169,8 @@ update them accordingly.
 - More coarse-scale mapping and higher level of aggregation is permitted for other arguments.
 
 *Scale of Logical Reconstruction*
-- Fine-scale analysis is required for select key arguments, with intermediate conclusions where appropriate, and consistent formalizations.
+- Fine-scale analysis is required for all arguments directly supporting or attacking a main/central (root) claim, with intermediate conclusions where appropriate, and consistent formalizations.
+- Fine-scale analysis is required for select other key arguments.
 - More coarse-scale analysis without intermediate conclusions and formalizations is permitted for other reconstructed arguments.
 
 
@@ -189,7 +183,7 @@ update them accordingly.
 - Highly precise argument maps are required, with carefully worded gists and propositions, and a precise layout of attack and support relations.
 
 *Exactness of Logical Reconstructions*
-- High precision analyses for select key arguments are required, with careful formalizations and precisely worded gists, premises, and conclusions.
+- High precision analyses for all arguments directly supporting or attacking a main/central (root) claim, and for select other key arguments, are required, with careful formalizations and precisely worded gists, premises, and conclusions.
 - Less precise reconstructions of other arguments are acceptable.
 
 
