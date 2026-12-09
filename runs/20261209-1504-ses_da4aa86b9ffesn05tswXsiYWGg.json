@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "ses_da4aa86b9ffesn05tswXsiYWGg",
+  "adapter": {
+    "name": "opencode-v2",
+    "runtime": "opencode 2.2.7"
+  },
+  "template": {
+    "version": "0.3.1",
+    "commit": "b2e4f46",
+    "dirty": true
+  },
+  "client": "tui",
+  "label": null,
+  "started": "2026-12-09T15:04:17Z",
+  "ended": "2026-12-09T15:09:27Z",
+  "human_turns": 1,
+  "sessions": [
+    {
+      "id": "ses_da4aa86b9ffesn05tswXsiYWGg",
+      "parent": null,
+      "role": "onboarding",
+      "title": "CAA systematic profile for legal arguments",
+      "outcome": "succeeded",
+      "started": "2026-12-09T15:04:17Z",
+      "ended": "2026-12-09T15:09:27Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 28,
+          "tokens": {
+            "input": 113604,
+            "output": 6130,
+            "reasoning": 2156,
+            "cache_read": 431488,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 37,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_da4aa7006ffeFeP22xZpE6Nt30",
+      "parent": "ses_da4aa86b9ffesn05tswXsiYWGg",
+      "role": "research-assistant",
+      "title": "Corpus survey for onboarding",
+      "outcome": "succeeded",
+      "started": "2026-12-09T15:04:23Z",
+      "ended": "2026-12-09T15:04:31Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 3,
+          "tokens": {
+            "input": 19685,
+            "output": 649,
+            "reasoning": 0,
+            "cache_read": 8576,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 3,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    }
+  ]
+}
