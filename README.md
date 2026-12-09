@@ -16,23 +16,29 @@
 
 ## About this repository
 
-A systematic comprehensive argumentation analysis of **Google Inc.'s Motion to Dismiss Count VIII of Oracle's Complaint or, in the Alternative, for a More Definite Statement** (*Oracle America, Inc. v. Google Inc.*, No. 3:10-cv-03561-WHA, N.D. Cal., Dkt. 33, filed 4 October 2010). This is the motion in which Google challenges the copyright count of Oracle's Java/Android complaint on the pleadings. Built with the [argunauts-starter template](https://github.com/debatelab/argunauts-starter).
+A systematic comprehensive argumentation analysis (CAA) of **Google's Motion to Dismiss Count VIII** in *Oracle America, Inc. v. Google Inc.* (N.D. Cal., Dkt. 33, 4 October 2010), the motion in which Google attacks the copyright count of Oracle's Java/Android complaint on the pleadings. Built with the [argunauts-starter template](https://github.com/debatelab/argunauts-starter).
 
 > [!TIP]
-> **Why this corpus.** The same motion is the subject of a legal-AI reasoning benchmark on *Overfitting Dicta*: [Oracle v. Google Dkt. 33 — Motion to Dismiss Count VIII](https://overfittingdicta.com/legal-ai-benchmarks/oracle-v-google/motion-to-dismiss-count-8). The benchmark tests how well frontier models analyse the motion's arguments, apply the authorities it cites, and connect the complaint's allegations to the relief requested. It breaks the argument into 17 "reasoning pathways" and scores model outputs with pairwise rankings and atomic criteria. A CAA of the same text gives an explicit, checkable reconstruction of the motion's argumentation, which can be set against those model outputs once the run is complete (see [Comparison with the benchmark](#comparison-with-the-overfitting-dicta-benchmark)).
+> **Why this corpus.** The motion is the subject of a [legal-AI reasoning benchmark](https://overfittingdicta.com/legal-ai-benchmarks/oracle-v-google/motion-to-dismiss-count-8) on *Overfitting Dicta*, which scores frontier models on 17 "reasoning pathways". This CAA can be set against it ([comparison](#benchmark-comparison)).
 
-**Source.** One text in [`corpus/`](corpus/):
+<details>
+<summary><b>The motion.</b> Google asks the court to dismiss Oracle's copyright count for failure to state a claim, or else to order a more definite statement. Its core objection: Oracle never says which part of Android infringes, or how. The corpus is one Markdown transcription of the filing (about 5,400 words).</summary>
 
 - [`Oracle v. Google — Motion to Dismiss Count VIII (Dkt. 33).md`](<corpus/Oracle v. Google — Motion to Dismiss Count VIII (Dkt. 33).md>): Google Inc. (counsel: King & Spalding LLP), *Google Inc.'s Motion to Dismiss Count VIII of Plaintiff's Complaint or, in the Alternative, for a More Definite Statement*, 4 October 2010; about 5,400 words. This is a Markdown transcription of the filed PDF (from Dockets.Justia.com). The transcription drops the pleading-paper line numbers, running footers and page numbers, rejoins words split across lines, and keeps the 26 footnotes as Markdown footnotes. Errors in the filing itself are kept as filed.
 
-**What's in the motion.** Google asks the court to dismiss Count VIII (copyright infringement) under Rule 12(b)(6), or else to order Oracle to give a more definite statement under Rule 12(e). After a factual background on the open-source Android platform, the Dalvik VM and Oracle's two asserted copyright registrations (Java 2 SE 1.4 and Java SE 5.0), the motion argues:
+After a factual background on the open-source Android platform, the Dalvik VM and Oracle's two asserted copyright registrations (Java 2 SE 1.4 and Java SE 5.0), the motion argues:
 
 - *Pleading standard:* under *Twombly*, *Iqbal* and Form 19, as applied in *Miller v. Facebook* and *Cutler v. Enzymes*, a copyright complaint must identify the infringing work and say *how* it infringes.
 - *Direct infringement:* Oracle's ¶ 39 only recites the § 106 rights. It names no accused work, no type of material and no manner of copying in an 11-million-line platform whose source is entirely public, so Oracle cannot plead a need for discovery.
 - *Secondary liability:* "obtaining" and "using" are not exclusive rights under § 106, and Oracle pleads no third-party infringement and no inducing act by Google (*Perfect 10 v. Visa*).
 - *Alternative relief:* on the model of *Sega v. Accolade*, Oracle should at least be ordered to specify the works, portions, derivative works and acts it accuses.
 
-**Setup.** The *systematic* profile in [`work/spec.md`](work/spec.md), tailored in onboarding; decisions and the principal's answers are recorded in the [project charter](work/rfcs/0000-project-charter.md). Changes from the profile defaults:
+</details>
+
+<details>
+<summary><b>Setup.</b> The <i>systematic</i> profile, tailored in onboarding with one change: every argument that directly supports or attacks a central claim is reconstructed at fine scale and formalized. Everything else is the profile default.</summary>
+
+The spec is [`work/spec.md`](work/spec.md); decisions and the principal's answers are recorded in the [project charter](work/rfcs/0000-project-charter.md). Changes from the profile defaults:
 
 ```diff
  *Scope of Logical Reconstructions*
@@ -50,22 +56,23 @@ A systematic comprehensive argumentation analysis of **Google Inc.'s Motion to D
 +- High precision analyses for all arguments directly supporting or attacking a main/central (root) claim, and for select other key arguments, are required, with careful formalizations and precisely worded gists, premises, and conclusions.
 ```
 
-In short, every argument that directly supports or attacks a central (root) claim is reconstructed at fine scale and formalized. Goals, rationality standard (deductive validity in classical logic), documentation and accuracy (systematic over exegetic accuracy) are the profile defaults. Formalization coverage is `selected`, so beyond the root-adjacent arguments, only select key arguments are formalized. Breaking spec changes need no approval during the run, and the run covers the whole corpus step by step, with no pilot slice.
+</details>
 
-**Results.** *Pending: the analysis has not been run yet.*
+<details>
+<summary><b>Results.</b> Complete run: all checks pass and all milestones are closed. The map has two central claims (dismiss Count VIII; else a Rule 12(e) order), 11 arguments and 23 claims; all 11 arguments are reconstructed, 9 formalized and checked with Z3. One unattended session with GLM-5.3-Flash, about 100 minutes.</summary>
 
-<!-- TODO after the run, following the caa-netzdebatte-bge README:
-- Validation status: `just all-validate` (errors/warnings), milestones in work/plan.md closed, review-lead verdict on the spec.
-- Central claims and how the analysis is organized around them (link the RFCs in work/rfcs/).
-- Map statistics: arguments, claims, support/attack relations, connected components (`just all-stats`).
-- Reconstructions: how many arguments are reconstructed, how many are formalized and checked with Z3.
-- Annotations: number of spans.
-- Run facts: sessions, agent sessions, duration, models and reasoning effort; logs in runs/.
--->
+`just all-validate` passes (0 errors, 0 warnings), all milestones in [`work/plan.md`](work/plan.md) are closed, and the review-lead judged the spec met.
 
-Known weaknesses, measured against the spec:
+- **Structure.** There are two central claims, *[Dismiss Count VIII]* and the Rule 12(e) alternative *[More Definite Statement Alternative]* ([RFC 0001](work/rfcs/0001-central-claims-and-interpretive-decisions-for-the-map.md)). Dismissal rests on separate deficiency arguments for the direct (¶ 39) and vicarious (¶ 40) theories, built on *Twombly*/*Iqbal* and the copyright "how" requirement; the 12(e) branch rests on the vagueness charge and *Sega*.
+- **Size.** The [map](work/reconstructions/map.argdown) has 11 arguments and 23 claims, all supports (it is a one-sided brief), in one component. All 11 arguments are [reconstructed](work/reconstructions/arguments/), 9 formalized and checked with Z3.
+- **Run.** One unattended session (34 agent sessions, about 100 minutes) with GLM-5.3-Flash at low effort; logs in [`runs/`](runs/).
 
-- *Pending.* <!-- TODO after the run: weaknesses measured against work/spec.md, each with *Why* and, where useful, *Reading*. -->
+Known weaknesses, measured against the spec (mostly found by the [benchmark judge](benchmark/results/caa-assessment.md)):
+
+- **Main line coarser than the charter requires.** *Direct Claim Deficient* folds four omissions into one premise, and *Vicarious Claim Deficient* merges the stand-alone § 106 point with other premises.
+- **Formalizations partly assume their result.** Google's deficiency findings are built into the premise stating the Complaint's content, and one premise (*How-Pleading Requirement* (7)) is ad hoc. The Z3 checks prove less than they appear to.
+- **Footnotes and order terms** are left out or kept in comments, which the spec allows for auxiliary material.
+- **Smaller misreadings:** a provisional Dalvik premise in the vagueness charge, and "dates" in the synopsis's version of the requested order.
 
 <!-- TODO after the run: render the map and add it here, e.g.
 [![Argument map of Google's motion to dismiss Count VIII](docs/assets/argument-map.png)](docs/assets/argument-map.png)
@@ -73,11 +80,27 @@ Known weaknesses, measured against the spec:
 *Argument map rendered from [`work/reconstructions/main.argdown`](work/reconstructions/main.argdown), the map with the reconstructions folded in. Dark nodes are arguments, white nodes claims; green arrows are supports, red arrows attacks.*
 -->
 
-### Comparison with the Overfitting Dicta benchmark
+</details>
 
-*Pending: to be done after the run.* The plan is to set the CAA's central claims, argument map and reconstructions against the benchmark's 17 reasoning pathways and the model outputs published there. This would show which of the motion's lines of reasoning the models found or missed, and where an explicit reconstruction differs from their reading.
+<details>
+<summary><a id="benchmark-comparison"></a><b>Comparison with the benchmark.</b> Scored against the benchmark's criteria by a blinded LLM judge, the CAA is <i>broad but less precise</i>: it finds 93 % of the criteria (GLM 5.3 FlashX: 81–86 %) but fully meets only 57 % (GLM: 58–68 %). It catches most of what GLM misses, and its gaps come largely from the systematic profile.</summary>
 
-<!-- TODO after the run: method of comparison, pathway-by-pathway correspondence to map nodes / reconstructed arguments, findings. -->
+The benchmark's 17 pathways and 74 distinct criteria (with model ratings, no answer texts) were downloaded to [`benchmark/overfittingdicta/`](benchmark/overfittingdicta/). A blinded Claude judge scored the CAA against them, using its own 0–3 rubric ([prompt](benchmark/judge-prompt.md), [report](benchmark/results/caa-assessment.md)).
+
+- Criteria found (rated 1 or higher): CAA 93 %, GLM 81–86 %, top model 99 %.
+- Criteria fully met (rated 3): CAA 57 %, GLM 58–68 %, top model 91 %.
+- Of the 12 criteria that at least two GLM configurations miss entirely, the CAA finds 11. They are the prefiling-access/Rule 11 answer (P09) and the Rule 12(e) standard and order terms (P12–P16).
+- The CAA misses footnote 26 (P14), the "for this reason alone" § 106 disposition, and wording-level points; it is weaker than GLM on the main line (P01–P07, P17).
+
+Relation to the *systematic* profile:
+
+- **Breadth comes from the profile.** The deductive standard forces the implicit steps into the open (12(e) threshold, access as a rebuttal). Charter scope reconstructs every argument adjacent to a root claim, so the 12(e) branch is worked out fully. Annotations cover the whole text.
+- **Imprecision is partly permitted.** Coarse scale outside the key arguments, systematic before exegetic accuracy, and auxiliary material may be omitted. Hence footnotes are dropped, order terms sit in comments, and wording criteria get a 2.
+- **Partly a shortfall against our own spec.** The charter demands fine scale for root-adjacent arguments, yet Direct Claim Deficient packs four omissions into one premise.
+- **Errors where deduction meets rhetoric.** "Striking and telling" became a premise that entails dismissal, backed by a phrase that is not in the motion. The non-redundancy rule should have kept "for this reason alone" a separate argument.
+- **Caveats.** The judge differs from the benchmark's, the 2-or-3 boundary is rubric-dependent, it is a single run, and the GLM answers are unseen. The found/missed split is more robust than the totals.
+
+</details>
 
 **Licence note.** The corpus is a public court filing written by Google's counsel and obtained from Dockets.Justia.com. It is not covered by this repository's AGPL-3.0 licence. <!-- TODO before release: licence for showcase bundles (work/ and runs/), e.g. CC BY 4.0 except for the reproduced corpus text. -->
 

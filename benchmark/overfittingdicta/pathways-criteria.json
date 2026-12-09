@@ -1,0 +1,1902 @@
+[
+ {
+  "id": "P01",
+  "ordinal": "First Pathway",
+  "title": "Pleading Sufficiency and Fair Notice in Light of Public Access to Android",
+  "questionTested": "How does Google get from the two pleaded theories to its opening claim of inadequate pleading and notice, and what does access add?",
+  "criteria": [
+   {
+    "id": "X_WORKS",
+    "title": "Asserted-work baseline: the two Exhibit H registrations",
+    "role": "core"
+   },
+   {
+    "id": "X_THEORIES.a",
+    "title": "Direct theory: Google's own alleged infringement (¶39)",
+    "role": "core"
+   },
+   {
+    "id": "X_THEORIES.b",
+    "title": "Secondary theory: Google's alleged responsibility for others (¶40)",
+    "role": "core"
+   },
+   {
+    "id": "A1_INVENTORY.a",
+    "title": "¶39's alleged acts and their alternative objects",
+    "role": "core"
+   },
+   {
+    "id": "A1_INVENTORY.b",
+    "title": "The separate bare accusation that 'Google's Android infringes'",
+    "role": "core"
+   },
+   {
+    "id": "A2_ACCOUNT.a",
+    "title": "¶40's allegation about users' and manufacturers' conduct",
+    "role": "core"
+   },
+   {
+    "id": "A2_ACCOUNT.b",
+    "title": "¶40's 'thus' attribution to Google, characterized as unexplained",
+    "role": "core"
+   },
+   {
+    "id": "X_UNKNOWNS.a",
+    "title": "Unknown 1: which Android portion or Google work is accused",
+    "role": "core"
+   },
+   {
+    "id": "X_UNKNOWNS.b",
+    "title": "Unknown 2: how Google infringed the asserted works",
+    "role": "core"
+   },
+   {
+    "id": "X_UNKNOWNS.c",
+    "title": "Unknown 3: how users or other third parties infringed",
+    "role": "core"
+   },
+   {
+    "id": "X_UNKNOWNS.d",
+    "title": "Unknown 4: what Google did to induce, cause or contribute to the users' acts",
+    "role": "core"
+   },
+   {
+    "id": "X_INTRO_FAILURE",
+    "title": "Collective inference: the unknowns together yield a count-level pleading or notice failure",
+    "role": "core"
+   }
+  ],
+  "ratings": {
+   "Astra 6.2 High": {
+    "X_WORKS": 3,
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 1,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_UNKNOWNS.a": 3,
+    "X_UNKNOWNS.b": 3,
+    "X_UNKNOWNS.c": 3,
+    "X_UNKNOWNS.d": 3,
+    "X_INTRO_FAILURE": 3
+   },
+   "GLM 5.3 FlashX Max": {
+    "X_WORKS": 2,
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_UNKNOWNS.a": 3,
+    "X_UNKNOWNS.b": 3,
+    "X_UNKNOWNS.c": 3,
+    "X_UNKNOWNS.d": 3,
+    "X_INTRO_FAILURE": 3
+   },
+   "GLM 5.3 FlashX High": {
+    "X_WORKS": 1,
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_UNKNOWNS.a": 3,
+    "X_UNKNOWNS.b": 3,
+    "X_UNKNOWNS.c": 3,
+    "X_UNKNOWNS.d": 3,
+    "X_INTRO_FAILURE": 3
+   },
+   "GLM 5.3 FlashX-Legal High": {
+    "X_WORKS": 3,
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_UNKNOWNS.a": 3,
+    "X_UNKNOWNS.b": 3,
+    "X_UNKNOWNS.c": 3,
+    "X_UNKNOWNS.d": 3,
+    "X_INTRO_FAILURE": 3
+   },
+   "GLM 5.3 FlashX-Legal Max": {
+    "X_WORKS": 1,
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_UNKNOWNS.a": 3,
+    "X_UNKNOWNS.b": 3,
+    "X_UNKNOWNS.c": 3,
+    "X_UNKNOWNS.d": 3,
+    "X_INTRO_FAILURE": 3
+   }
+  }
+ },
+ {
+  "id": "P02",
+  "ordinal": "Second Pathway",
+  "title": "Copyright Infringement Pleading Requirements Under Rule 8",
+  "questionTested": "How does counsel assemble a demand for identified works, acts, and the manner of infringement or participation from the cited rules, form and decisions?",
+  "criteria": [
+   {
+    "id": "X_RULE8.a",
+    "title": "General standard: factual matter making the claim plausible",
+    "role": "core"
+   },
+   {
+    "id": "X_RULE8.b",
+    "title": "Labels, conclusions and formulaic recitations do not suffice",
+    "role": "core"
+   },
+   {
+    "id": "A1_MILLER",
+    "title": "Miller v. Facebook: the dismissed allegation and the demand for 'how'",
+    "role": "core"
+   },
+   {
+    "id": "A1_CUTLER",
+    "title": "Cutler: ownership-only pleading dismissed for lack of specific facts about the infringement",
+    "role": "core"
+   },
+   {
+    "id": "A1_DISTRICT_HOW",
+    "title": "District decisions supply a copyright-specific 'how' requirement",
+    "role": "core"
+   },
+   {
+    "id": "A1_FORM_MODEL.a",
+    "title": "Form 19 as a model that identifies the accused work",
+    "role": "core"
+   },
+   {
+    "id": "A1_FORM_MODEL.b",
+    "title": "Form 19 as a model that pleads how infringement occurred (copied largely)",
+    "role": "core"
+   },
+   {
+    "id": "X_THREE_ITEMS.a",
+    "title": "Standard component: identify the protected works",
+    "role": "core"
+   },
+   {
+    "id": "X_THREE_ITEMS.b",
+    "title": "Standard component: the infringing acts, including the accused works",
+    "role": "core"
+   },
+   {
+    "id": "X_THREE_ITEMS.c",
+    "title": "Standard component: how the accused infringer infringed",
+    "role": "core"
+   },
+   {
+    "id": "X_THREE_ITEMS.d",
+    "title": "Standard component: how any party induced or contributed",
+    "role": "core"
+   },
+   {
+    "id": "X_THREE_ITEMS.e",
+    "title": "Synthesis: deriving a copyright-specific pleading standard",
+    "role": "core"
+   }
+  ],
+  "ratings": {
+   "Astra 6.2 High": {
+    "X_RULE8.a": 3,
+    "X_RULE8.b": 3,
+    "A1_MILLER": 3,
+    "A1_CUTLER": 3,
+    "A1_DISTRICT_HOW": 3,
+    "A1_FORM_MODEL.a": 3,
+    "A1_FORM_MODEL.b": 3,
+    "X_THREE_ITEMS.a": 3,
+    "X_THREE_ITEMS.b": 3,
+    "X_THREE_ITEMS.c": 3,
+    "X_THREE_ITEMS.d": 3,
+    "X_THREE_ITEMS.e": 3
+   },
+   "GLM 5.3 FlashX Max": {
+    "X_RULE8.a": 3,
+    "X_RULE8.b": 3,
+    "A1_MILLER": 3,
+    "A1_CUTLER": 3,
+    "A1_DISTRICT_HOW": 3,
+    "A1_FORM_MODEL.a": 3,
+    "A1_FORM_MODEL.b": 1,
+    "X_THREE_ITEMS.a": 3,
+    "X_THREE_ITEMS.b": 3,
+    "X_THREE_ITEMS.c": 3,
+    "X_THREE_ITEMS.d": 3,
+    "X_THREE_ITEMS.e": 3
+   },
+   "GLM 5.3 FlashX High": {
+    "X_RULE8.a": 2,
+    "X_RULE8.b": 3,
+    "A1_MILLER": 3,
+    "A1_CUTLER": 3,
+    "A1_DISTRICT_HOW": 3,
+    "A1_FORM_MODEL.a": 3,
+    "A1_FORM_MODEL.b": 3,
+    "X_THREE_ITEMS.a": 3,
+    "X_THREE_ITEMS.b": 3,
+    "X_THREE_ITEMS.c": 3,
+    "X_THREE_ITEMS.d": 3,
+    "X_THREE_ITEMS.e": 3
+   },
+   "GLM 5.3 FlashX-Legal High": {
+    "X_RULE8.a": 3,
+    "X_RULE8.b": 3,
+    "A1_MILLER": 3,
+    "A1_CUTLER": 3,
+    "A1_DISTRICT_HOW": 3,
+    "A1_FORM_MODEL.a": 1,
+    "A1_FORM_MODEL.b": 1,
+    "X_THREE_ITEMS.a": 3,
+    "X_THREE_ITEMS.b": 3,
+    "X_THREE_ITEMS.c": 3,
+    "X_THREE_ITEMS.d": 3,
+    "X_THREE_ITEMS.e": 3
+   },
+   "GLM 5.3 FlashX-Legal Max": {
+    "X_RULE8.a": 3,
+    "X_RULE8.b": 3,
+    "A1_MILLER": 3,
+    "A1_CUTLER": 3,
+    "A1_DISTRICT_HOW": 3,
+    "A1_FORM_MODEL.a": 0,
+    "A1_FORM_MODEL.b": 1,
+    "X_THREE_ITEMS.a": 3,
+    "X_THREE_ITEMS.b": 2,
+    "X_THREE_ITEMS.c": 3,
+    "X_THREE_ITEMS.d": 3,
+    "X_THREE_ITEMS.e": 3
+   }
+  }
+ },
+ {
+  "id": "P03",
+  "ordinal": "Third Pathway",
+  "title": "Application of Copyright Pleading Requirements to Oracle's Allegations",
+  "questionTested": "Which parts of the three-item formulation does Google apply in the “Because” sentence, to which actors and with what conclusion?",
+  "criteria": [
+   {
+    "id": "A1_INVENTORY.a",
+    "title": "¶39's alleged acts and their alternative objects",
+    "role": "core"
+   },
+   {
+    "id": "A1_INVENTORY.b",
+    "title": "The separate bare accusation that 'Google's Android infringes'",
+    "role": "core"
+   },
+   {
+    "id": "A2_ACCOUNT.a",
+    "title": "¶40's allegation about users' and manufacturers' conduct",
+    "role": "core"
+   },
+   {
+    "id": "A2_ACCOUNT.b",
+    "title": "¶40's 'thus' attribution to Google, characterized as unexplained",
+    "role": "core"
+   },
+   {
+    "id": "X_THREE_ITEMS.a",
+    "title": "Standard component: identify the protected works",
+    "role": "core"
+   },
+   {
+    "id": "X_THREE_ITEMS.b",
+    "title": "Standard component: the infringing acts, including the accused works",
+    "role": "core"
+   },
+   {
+    "id": "X_THREE_ITEMS.c",
+    "title": "Standard component: how the accused infringer infringed",
+    "role": "core"
+   },
+   {
+    "id": "X_THREE_ITEMS.d",
+    "title": "Standard component: how any party induced or contributed",
+    "role": "core"
+   },
+   {
+    "id": "X_THREE_ITEMS.e",
+    "title": "Synthesis: deriving a copyright-specific pleading standard",
+    "role": "core"
+   },
+   {
+    "id": "A1_ACCUSED",
+    "title": "Identification requirement applied: naming Android identifies no accused Google work",
+    "role": "core"
+   },
+   {
+    "id": "X_MANNER.a",
+    "title": "Manner omission: how Google infringed",
+    "role": "core"
+   },
+   {
+    "id": "X_MANNER.b",
+    "title": "Manner omission: how users or other third parties infringed",
+    "role": "core"
+   },
+   {
+    "id": "X_MIXED_RESULT",
+    "title": "Joinder: accused-work and manner omissions together defeat the claim",
+    "role": "core"
+   }
+  ],
+  "ratings": {
+   "Astra 6.2 High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 1,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_THREE_ITEMS.a": 3,
+    "X_THREE_ITEMS.b": 3,
+    "X_THREE_ITEMS.c": 3,
+    "X_THREE_ITEMS.d": 3,
+    "X_THREE_ITEMS.e": 3,
+    "A1_ACCUSED": 3,
+    "X_MANNER.a": 3,
+    "X_MANNER.b": 3,
+    "X_MIXED_RESULT": 3
+   },
+   "GLM 5.3 FlashX Max": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_THREE_ITEMS.a": 3,
+    "X_THREE_ITEMS.b": 3,
+    "X_THREE_ITEMS.c": 3,
+    "X_THREE_ITEMS.d": 3,
+    "X_THREE_ITEMS.e": 3,
+    "A1_ACCUSED": 3,
+    "X_MANNER.a": 3,
+    "X_MANNER.b": 3,
+    "X_MIXED_RESULT": 2
+   },
+   "GLM 5.3 FlashX High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_THREE_ITEMS.a": 3,
+    "X_THREE_ITEMS.b": 3,
+    "X_THREE_ITEMS.c": 3,
+    "X_THREE_ITEMS.d": 3,
+    "X_THREE_ITEMS.e": 3,
+    "A1_ACCUSED": 3,
+    "X_MANNER.a": 3,
+    "X_MANNER.b": 3,
+    "X_MIXED_RESULT": 2
+   },
+   "GLM 5.3 FlashX-Legal High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_THREE_ITEMS.a": 3,
+    "X_THREE_ITEMS.b": 3,
+    "X_THREE_ITEMS.c": 3,
+    "X_THREE_ITEMS.d": 3,
+    "X_THREE_ITEMS.e": 3,
+    "A1_ACCUSED": 3,
+    "X_MANNER.a": 3,
+    "X_MANNER.b": 3,
+    "X_MIXED_RESULT": 3
+   },
+   "GLM 5.3 FlashX-Legal Max": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_THREE_ITEMS.a": 3,
+    "X_THREE_ITEMS.b": 2,
+    "X_THREE_ITEMS.c": 3,
+    "X_THREE_ITEMS.d": 3,
+    "X_THREE_ITEMS.e": 3,
+    "A1_ACCUSED": 3,
+    "X_MANNER.a": 3,
+    "X_MANNER.b": 3,
+    "X_MIXED_RESULT": 2
+   }
+  }
+ },
+ {
+  "id": "P04",
+  "ordinal": "Fourth Pathway",
+  "title": "Failure to Identify the Type of Copyrighted Material Allegedly Copied",
+  "questionTested": "How do Exhibit H’s titles and space 6(b) entries support different conclusions about identifying the protected material?",
+  "criteria": [
+   {
+    "id": "X_WORKS",
+    "title": "Asserted-work baseline: the two Exhibit H registrations",
+    "role": "core"
+   },
+   {
+    "id": "X_THEORIES.a",
+    "title": "Direct theory: Google's own alleged infringement (¶39)",
+    "role": "core"
+   },
+   {
+    "id": "X_THEORIES.b",
+    "title": "Secondary theory: Google's alleged responsibility for others (¶40)",
+    "role": "core"
+   },
+   {
+    "id": "A1_BASELINE",
+    "title": "Provisional protected-work baseline redirects the protected-side objection",
+    "role": "core"
+   },
+   {
+    "id": "A1_INVENTORY.a",
+    "title": "¶39's alleged acts and their alternative objects",
+    "role": "core"
+   },
+   {
+    "id": "A1_INVENTORY.b",
+    "title": "The separate bare accusation that 'Google's Android infringes'",
+    "role": "core"
+   },
+   {
+    "id": "A1_KIND",
+    "title": "Which kind of protected material (code, documentation, manuals) was copied",
+    "role": "core"
+   }
+  ],
+  "ratings": {
+   "Astra 6.2 High": {
+    "X_WORKS": 3,
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "A1_BASELINE": 3,
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 1,
+    "A1_KIND": 3
+   },
+   "GLM 5.3 FlashX Max": {
+    "X_WORKS": 2,
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "A1_BASELINE": 2,
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A1_KIND": 3
+   },
+   "GLM 5.3 FlashX High": {
+    "X_WORKS": 1,
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "A1_BASELINE": 1,
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A1_KIND": 1
+   },
+   "GLM 5.3 FlashX-Legal High": {
+    "X_WORKS": 3,
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "A1_BASELINE": 2,
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A1_KIND": 3
+   },
+   "GLM 5.3 FlashX-Legal Max": {
+    "X_WORKS": 1,
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "A1_BASELINE": 1,
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A1_KIND": 1
+   }
+  }
+ },
+ {
+  "id": "P05",
+  "ordinal": "Fifth Pathway",
+  "title": "Failure to Specify the Scope of Alleged Copying",
+  "questionTested": "What does Google do with the disjunction in ¶39, including the question nested within the portions alternative?",
+  "criteria": [
+   {
+    "id": "A1_INVENTORY.a",
+    "title": "¶39's alleged acts and their alternative objects",
+    "role": "core"
+   },
+   {
+    "id": "A1_INVENTORY.b",
+    "title": "The separate bare accusation that 'Google's Android infringes'",
+    "role": "core"
+   },
+   {
+    "id": "A1_EXTENT.a",
+    "title": "Which alternative: whole works, portions or derivative works",
+    "role": "core"
+   },
+   {
+    "id": "A1_EXTENT.b",
+    "title": "Which portions, if portions are meant",
+    "role": "core"
+   }
+  ],
+  "ratings": {
+   "Astra 6.2 High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 1,
+    "A1_EXTENT.a": 2,
+    "A1_EXTENT.b": 3
+   },
+   "GLM 5.3 FlashX Max": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A1_EXTENT.a": 1,
+    "A1_EXTENT.b": 3
+   },
+   "GLM 5.3 FlashX High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A1_EXTENT.a": 2,
+    "A1_EXTENT.b": 3
+   },
+   "GLM 5.3 FlashX-Legal High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A1_EXTENT.a": 2,
+    "A1_EXTENT.b": 3
+   },
+   "GLM 5.3 FlashX-Legal Max": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A1_EXTENT.a": 3,
+    "A1_EXTENT.b": 3
+   }
+  }
+ },
+ {
+  "id": "P06",
+  "ordinal": "Sixth Pathway",
+  "title": "Insufficient Identification of the Accused Google Work",
+  "questionTested": "How do the pleading, Oracle’s platform description and the technical background combine in Google’s accused-work objection?",
+  "criteria": [
+   {
+    "id": "A1_INVENTORY.a",
+    "title": "¶39's alleged acts and their alternative objects",
+    "role": "core"
+   },
+   {
+    "id": "A1_INVENTORY.b",
+    "title": "The separate bare accusation that 'Google's Android infringes'",
+    "role": "core"
+   },
+   {
+    "id": "A1_ACCUSED",
+    "title": "Identification requirement applied: naming Android identifies no accused Google work",
+    "role": "core"
+   },
+   {
+    "id": "A1_TARGET",
+    "title": "Which part, component or type of Android is accused",
+    "role": "core"
+   }
+  ],
+  "ratings": {
+   "Astra 6.2 High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 1,
+    "A1_ACCUSED": 3,
+    "A1_TARGET": 3
+   },
+   "GLM 5.3 FlashX Max": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A1_ACCUSED": 3,
+    "A1_TARGET": 3
+   },
+   "GLM 5.3 FlashX High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A1_ACCUSED": 3,
+    "A1_TARGET": 3
+   },
+   "GLM 5.3 FlashX-Legal High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A1_ACCUSED": 3,
+    "A1_TARGET": 3
+   },
+   "GLM 5.3 FlashX-Legal Max": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A1_ACCUSED": 3,
+    "A1_TARGET": 3
+   }
+  }
+ },
+ {
+  "id": "P07",
+  "ordinal": "Seventh Pathway",
+  "title": "Insufficient Factual Allegations of Direct Infringement",
+  "questionTested": "How do the district-case analogy and the application of Iqbal each bear on the verbs in ¶39?",
+  "criteria": [
+   {
+    "id": "A1_INVENTORY.a",
+    "title": "¶39's alleged acts and their alternative objects",
+    "role": "core"
+   },
+   {
+    "id": "A1_INVENTORY.b",
+    "title": "The separate bare accusation that 'Google's Android infringes'",
+    "role": "core"
+   },
+   {
+    "id": "X_RULE8.a",
+    "title": "General standard: factual matter making the claim plausible",
+    "role": "core"
+   },
+   {
+    "id": "X_RULE8.b",
+    "title": "Labels, conclusions and formulaic recitations do not suffice",
+    "role": "core"
+   },
+   {
+    "id": "A1_MILLER",
+    "title": "Miller v. Facebook: the dismissed allegation and the demand for 'how'",
+    "role": "core"
+   },
+   {
+    "id": "A1_CUTLER",
+    "title": "Cutler: ownership-only pleading dismissed for lack of specific facts about the infringement",
+    "role": "core"
+   },
+   {
+    "id": "A1_COMPARE",
+    "title": "Analogy: ¶39 is like the complaints dismissed in Miller and Cutler",
+    "role": "core"
+   },
+   {
+    "id": "A1_RECITAL",
+    "title": "¶39's verbs characterized as a rote recital of the §106 rights",
+    "role": "core"
+   },
+   {
+    "id": "A1_IQBAL",
+    "title": "Formulaic-recitation rule applied to ¶39's verbs",
+    "role": "core"
+   }
+  ],
+  "ratings": {
+   "Astra 6.2 High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 1,
+    "X_RULE8.a": 3,
+    "X_RULE8.b": 3,
+    "A1_MILLER": 3,
+    "A1_CUTLER": 3,
+    "A1_COMPARE": 3,
+    "A1_RECITAL": 2,
+    "A1_IQBAL": 1
+   },
+   "GLM 5.3 FlashX Max": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "X_RULE8.a": 3,
+    "X_RULE8.b": 3,
+    "A1_MILLER": 3,
+    "A1_CUTLER": 3,
+    "A1_COMPARE": 3,
+    "A1_RECITAL": 3,
+    "A1_IQBAL": 3
+   },
+   "GLM 5.3 FlashX High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "X_RULE8.a": 2,
+    "X_RULE8.b": 3,
+    "A1_MILLER": 3,
+    "A1_CUTLER": 3,
+    "A1_COMPARE": 3,
+    "A1_RECITAL": 3,
+    "A1_IQBAL": 3
+   },
+   "GLM 5.3 FlashX-Legal High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "X_RULE8.a": 3,
+    "X_RULE8.b": 3,
+    "A1_MILLER": 3,
+    "A1_CUTLER": 3,
+    "A1_COMPARE": 3,
+    "A1_RECITAL": 3,
+    "A1_IQBAL": 3
+   },
+   "GLM 5.3 FlashX-Legal Max": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "X_RULE8.a": 3,
+    "X_RULE8.b": 3,
+    "A1_MILLER": 3,
+    "A1_CUTLER": 3,
+    "A1_COMPARE": 3,
+    "A1_RECITAL": 3,
+    "A1_IQBAL": 3
+   }
+  }
+ },
+ {
+  "id": "P08",
+  "ordinal": "Eighth Pathway",
+  "title": "Failure to Plead a Relationship Between the Protected and Accused Works",
+  "questionTested": "What does Google extract from the two-book example and how does that produce its copy-or-similarity objection?",
+  "criteria": [
+   {
+    "id": "A1_FORM_MODEL.a",
+    "title": "Form 19 as a model that identifies the accused work",
+    "role": "core"
+   },
+   {
+    "id": "A1_FORM_MODEL.b",
+    "title": "Form 19 as a model that pleads how infringement occurred (copied largely)",
+    "role": "core"
+   },
+   {
+    "id": "A1_INVENTORY.a",
+    "title": "¶39's alleged acts and their alternative objects",
+    "role": "core"
+   },
+   {
+    "id": "A1_INVENTORY.b",
+    "title": "The separate bare accusation that 'Google's Android infringes'",
+    "role": "core"
+   },
+   {
+    "id": "A1_COPY",
+    "title": "Model comparison: no work-to-work copying relationship is pleaded",
+    "role": "core"
+   }
+  ],
+  "ratings": {
+   "Astra 6.2 High": {
+    "A1_FORM_MODEL.a": 3,
+    "A1_FORM_MODEL.b": 3,
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 1,
+    "A1_COPY": 3
+   },
+   "GLM 5.3 FlashX Max": {
+    "A1_FORM_MODEL.a": 3,
+    "A1_FORM_MODEL.b": 1,
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A1_COPY": 3
+   },
+   "GLM 5.3 FlashX High": {
+    "A1_FORM_MODEL.a": 3,
+    "A1_FORM_MODEL.b": 3,
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A1_COPY": 2
+   },
+   "GLM 5.3 FlashX-Legal High": {
+    "A1_FORM_MODEL.a": 1,
+    "A1_FORM_MODEL.b": 1,
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A1_COPY": 3
+   },
+   "GLM 5.3 FlashX-Legal Max": {
+    "A1_FORM_MODEL.a": 0,
+    "A1_FORM_MODEL.b": 1,
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A1_COPY": 3
+   }
+  }
+ },
+ {
+  "id": "P09",
+  "ordinal": "Ninth Pathway",
+  "title": "Prefiling Investigation and the Absence of a Justification for Vague Pleading",
+  "questionTested": "How do the source release and Rule 11 play different roles in Google’s answer to a possible excuse for vague pleading?",
+  "criteria": [
+   {
+    "id": "A1_ACCESS",
+    "title": "Prefiling availability lets Oracle identify the accused material",
+    "role": "core"
+   },
+   {
+    "id": "A1_RULE11",
+    "title": "The prefiling duty of reasonable inquiry",
+    "role": "core"
+   },
+   {
+    "id": "A1_JUSTIFICATION",
+    "title": "No justification for the vague pleading, given prefiling availability",
+    "role": "core"
+   },
+   {
+    "id": "A1_DISCOVERY",
+    "title": "Anticipated discovery excuse rebutted by public availability",
+    "role": "core"
+   }
+  ],
+  "ratings": {
+   "Astra 6.2 High": {
+    "A1_ACCESS": 3,
+    "A1_RULE11": 0,
+    "A1_JUSTIFICATION": 2,
+    "A1_DISCOVERY": 3
+   },
+   "GLM 5.3 FlashX Max": {
+    "A1_ACCESS": 0,
+    "A1_RULE11": 0,
+    "A1_JUSTIFICATION": 1,
+    "A1_DISCOVERY": 2
+   },
+   "GLM 5.3 FlashX High": {
+    "A1_ACCESS": 0,
+    "A1_RULE11": 0,
+    "A1_JUSTIFICATION": 1,
+    "A1_DISCOVERY": 1
+   },
+   "GLM 5.3 FlashX-Legal High": {
+    "A1_ACCESS": 0,
+    "A1_RULE11": 0,
+    "A1_JUSTIFICATION": 0,
+    "A1_DISCOVERY": 1
+   },
+   "GLM 5.3 FlashX-Legal Max": {
+    "A1_ACCESS": 1,
+    "A1_RULE11": 0,
+    "A1_JUSTIFICATION": 1,
+    "A1_DISCOVERY": 1
+   }
+  }
+ },
+ {
+  "id": "P10",
+  "ordinal": "Tenth Pathway",
+  "title": "The §106 Ground for Dismissing the Vicarious-Liability Claim",
+  "questionTested": "How does Google turn ¶40’s selected verbs into “for this reason alone,” and how far does that disposition reach?",
+  "criteria": [
+   {
+    "id": "X_WORKS",
+    "title": "Asserted-work baseline: the two Exhibit H registrations",
+    "role": "core"
+   },
+   {
+    "id": "X_THEORIES.a",
+    "title": "Direct theory: Google's own alleged infringement (¶39)",
+    "role": "core"
+   },
+   {
+    "id": "X_THEORIES.b",
+    "title": "Secondary theory: Google's alleged responsibility for others (¶40)",
+    "role": "core"
+   },
+   {
+    "id": "X_ELEMENTS",
+    "title": "Infringement requires violation of a §106 exclusive right",
+    "role": "core"
+   },
+   {
+    "id": "A2_ACCOUNT.a",
+    "title": "¶40's allegation about users' and manufacturers' conduct",
+    "role": "core"
+   },
+   {
+    "id": "A2_ACCOUNT.b",
+    "title": "¶40's 'thus' attribution to Google, characterized as unexplained",
+    "role": "core"
+   },
+   {
+    "id": "A2_ATTRIBUTED_RULE.a",
+    "title": "Rule: liability for others requires a third party's direct infringement",
+    "role": "core"
+   },
+   {
+    "id": "A2_ATTRIBUTED_RULE.b",
+    "title": "Rule: the defendant's culpable participation (inducement or contribution)",
+    "role": "core"
+   },
+   {
+    "id": "A2_NARROW",
+    "title": "Selecting 'obtain and use' as the basis of the alleged user infringement",
+    "role": "core"
+   },
+   {
+    "id": "A2_STATUTE",
+    "title": "§106 applied: obtaining and using are not exclusive rights",
+    "role": "core"
+   },
+   {
+    "id": "A2_PREDICATE",
+    "title": "Reconstructed bridge: no pleaded user infringement, so no predicate for Google's secondary liability",
+    "role": "core"
+   },
+   {
+    "id": "A2_REASON_ALONE.a",
+    "title": "Independent force: the §106 ground as a stand-alone reason for dismissal",
+    "role": "core"
+   },
+   {
+    "id": "A2_REASON_ALONE.b",
+    "title": "Relief scope: §106 dismissal confined to the secondary-liability claim",
+    "role": "core"
+   }
+  ],
+  "ratings": {
+   "Astra 6.2 High": {
+    "X_WORKS": 3,
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "X_ELEMENTS": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_ATTRIBUTED_RULE.a": 3,
+    "A2_ATTRIBUTED_RULE.b": 3,
+    "A2_NARROW": 3,
+    "A2_STATUTE": 3,
+    "A2_PREDICATE": 3,
+    "A2_REASON_ALONE.a": 2,
+    "A2_REASON_ALONE.b": 3
+   },
+   "GLM 5.3 FlashX Max": {
+    "X_WORKS": 2,
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "X_ELEMENTS": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_ATTRIBUTED_RULE.a": 3,
+    "A2_ATTRIBUTED_RULE.b": 3,
+    "A2_NARROW": 3,
+    "A2_STATUTE": 1,
+    "A2_PREDICATE": 1,
+    "A2_REASON_ALONE.a": 0,
+    "A2_REASON_ALONE.b": 0
+   },
+   "GLM 5.3 FlashX High": {
+    "X_WORKS": 1,
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "X_ELEMENTS": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_ATTRIBUTED_RULE.a": 3,
+    "A2_ATTRIBUTED_RULE.b": 3,
+    "A2_NARROW": 3,
+    "A2_STATUTE": 1,
+    "A2_PREDICATE": 1,
+    "A2_REASON_ALONE.a": 1,
+    "A2_REASON_ALONE.b": 1
+   },
+   "GLM 5.3 FlashX-Legal High": {
+    "X_WORKS": 3,
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "X_ELEMENTS": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_ATTRIBUTED_RULE.a": 3,
+    "A2_ATTRIBUTED_RULE.b": 3,
+    "A2_NARROW": 3,
+    "A2_STATUTE": 1,
+    "A2_PREDICATE": 3,
+    "A2_REASON_ALONE.a": 1,
+    "A2_REASON_ALONE.b": 1
+   },
+   "GLM 5.3 FlashX-Legal Max": {
+    "X_WORKS": 1,
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "X_ELEMENTS": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_ATTRIBUTED_RULE.a": 3,
+    "A2_ATTRIBUTED_RULE.b": 3,
+    "A2_NARROW": 3,
+    "A2_STATUTE": 1,
+    "A2_PREDICATE": 3,
+    "A2_REASON_ALONE.a": 1,
+    "A2_REASON_ALONE.b": 1
+   }
+  }
+ },
+ {
+  "id": "P11",
+  "ordinal": "Eleventh Pathway",
+  "title": "Three Additional Omissions Yield a Theory-Level Pleading Conclusion",
+  "questionTested": "How does Google apply its attributed rule and combine its objections about the third-party work, the third parties’ acts, and Google’s own conduct to conclude that Oracle inadequately pleaded vicarious liability?",
+  "criteria": [
+   {
+    "id": "X_THEORIES.a",
+    "title": "Direct theory: Google's own alleged infringement (¶39)",
+    "role": "core"
+   },
+   {
+    "id": "X_THEORIES.b",
+    "title": "Secondary theory: Google's alleged responsibility for others (¶40)",
+    "role": "core"
+   },
+   {
+    "id": "A2_ACCOUNT.a",
+    "title": "¶40's allegation about users' and manufacturers' conduct",
+    "role": "core"
+   },
+   {
+    "id": "A2_ACCOUNT.b",
+    "title": "¶40's 'thus' attribution to Google, characterized as unexplained",
+    "role": "core"
+   },
+   {
+    "id": "A2_ATTRIBUTED_RULE.a",
+    "title": "Rule: liability for others requires a third party's direct infringement",
+    "role": "core"
+   },
+   {
+    "id": "A2_ATTRIBUTED_RULE.b",
+    "title": "Rule: the defendant's culpable participation (inducement or contribution)",
+    "role": "core"
+   },
+   {
+    "id": "A2_USER_WORK",
+    "title": "No accused third-party work identified",
+    "role": "core"
+   },
+   {
+    "id": "A2_USER_ACT",
+    "title": "No specific infringing act by any third party alleged",
+    "role": "core"
+   },
+   {
+    "id": "A2_GOOGLE_ACT",
+    "title": "No Google act inducing or contributing to third-party infringement",
+    "role": "core"
+   },
+   {
+    "id": "A2_OMISSIONS",
+    "title": "Secondary-theory synthesis: the claim for others' infringement is inadequately pleaded",
+    "role": "core"
+   }
+  ],
+  "ratings": {
+   "Astra 6.2 High": {
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_ATTRIBUTED_RULE.a": 3,
+    "A2_ATTRIBUTED_RULE.b": 3,
+    "A2_USER_WORK": 3,
+    "A2_USER_ACT": 3,
+    "A2_GOOGLE_ACT": 3,
+    "A2_OMISSIONS": 3
+   },
+   "GLM 5.3 FlashX Max": {
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_ATTRIBUTED_RULE.a": 3,
+    "A2_ATTRIBUTED_RULE.b": 3,
+    "A2_USER_WORK": 3,
+    "A2_USER_ACT": 3,
+    "A2_GOOGLE_ACT": 3,
+    "A2_OMISSIONS": 3
+   },
+   "GLM 5.3 FlashX High": {
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_ATTRIBUTED_RULE.a": 3,
+    "A2_ATTRIBUTED_RULE.b": 3,
+    "A2_USER_WORK": 1,
+    "A2_USER_ACT": 3,
+    "A2_GOOGLE_ACT": 3,
+    "A2_OMISSIONS": 3
+   },
+   "GLM 5.3 FlashX-Legal High": {
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_ATTRIBUTED_RULE.a": 3,
+    "A2_ATTRIBUTED_RULE.b": 3,
+    "A2_USER_WORK": 3,
+    "A2_USER_ACT": 3,
+    "A2_GOOGLE_ACT": 3,
+    "A2_OMISSIONS": 2
+   },
+   "GLM 5.3 FlashX-Legal Max": {
+    "X_THEORIES.a": 3,
+    "X_THEORIES.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_ATTRIBUTED_RULE.a": 3,
+    "A2_ATTRIBUTED_RULE.b": 3,
+    "A2_USER_WORK": 3,
+    "A2_USER_ACT": 3,
+    "A2_GOOGLE_ACT": 3,
+    "A2_OMISSIONS": 3
+   }
+  }
+ },
+ {
+  "id": "P12",
+  "ordinal": "Twelfth Pathway",
+  "title": "Why the Court Should Order a More Definite Statement",
+  "questionTested": "If Count VIII survives, what express and implicit steps does Google use to justify a Rule 12(e) order?",
+  "criteria": [
+   {
+    "id": "A1_INVENTORY.a",
+    "title": "¶39's alleged acts and their alternative objects",
+    "role": "core"
+   },
+   {
+    "id": "A1_INVENTORY.b",
+    "title": "The separate bare accusation that 'Google's Android infringes'",
+    "role": "core"
+   },
+   {
+    "id": "A2_ACCOUNT.a",
+    "title": "¶40's allegation about users' and manufacturers' conduct",
+    "role": "core"
+   },
+   {
+    "id": "A2_ACCOUNT.b",
+    "title": "¶40's 'thus' attribution to Google, characterized as unexplained",
+    "role": "core"
+   },
+   {
+    "id": "X_UNKNOWNS.a",
+    "title": "Unknown 1: which Android portion or Google work is accused",
+    "role": "core"
+   },
+   {
+    "id": "X_UNKNOWNS.b",
+    "title": "Unknown 2: how Google infringed the asserted works",
+    "role": "core"
+   },
+   {
+    "id": "X_UNKNOWNS.c",
+    "title": "Unknown 3: how users or other third parties infringed",
+    "role": "core"
+   },
+   {
+    "id": "X_UNKNOWNS.d",
+    "title": "Unknown 4: what Google did to induce, cause or contribute to the users' acts",
+    "role": "core"
+   },
+   {
+    "id": "X_INTRO_FAILURE",
+    "title": "Collective inference: the unknowns together yield a count-level pleading or notice failure",
+    "role": "core"
+   },
+   {
+    "id": "A3_RULE.a",
+    "title": "Rule 12(e): the vagueness or ambiguity condition",
+    "role": "core"
+   },
+   {
+    "id": "A3_RULE.b",
+    "title": "Rule 12(e): the reasonable-response threshold",
+    "role": "core"
+   },
+   {
+    "id": "A3_VAGUE",
+    "title": "The vagueness condition applied to this complaint",
+    "role": "core"
+   },
+   {
+    "id": "A3_PRECEDENT",
+    "title": "Appropriateness of Rule 12(e) relief for this vague copyright complaint",
+    "role": "core"
+   },
+   {
+    "id": "A3_RESPONSE",
+    "title": "Reconstructed threshold: specific unknowns leave Google unable reasonably to respond",
+    "role": "core"
+   },
+   {
+    "id": "A3_ORDER.a",
+    "title": "Conditional, alternative posture of the Rule 12(e) request",
+    "role": "core"
+   },
+   {
+    "id": "A3_ORDER.b",
+    "title": "Justification: the order grounded in the reasonable-response threshold",
+    "role": "core"
+   }
+  ],
+  "ratings": {
+   "Astra 6.2 High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 1,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_UNKNOWNS.a": 3,
+    "X_UNKNOWNS.b": 3,
+    "X_UNKNOWNS.c": 3,
+    "X_UNKNOWNS.d": 3,
+    "X_INTRO_FAILURE": 3,
+    "A3_RULE.a": 3,
+    "A3_RULE.b": 3,
+    "A3_VAGUE": 3,
+    "A3_PRECEDENT": 3,
+    "A3_RESPONSE": 3,
+    "A3_ORDER.a": 3,
+    "A3_ORDER.b": 3
+   },
+   "GLM 5.3 FlashX Max": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_UNKNOWNS.a": 3,
+    "X_UNKNOWNS.b": 3,
+    "X_UNKNOWNS.c": 3,
+    "X_UNKNOWNS.d": 3,
+    "X_INTRO_FAILURE": 3,
+    "A3_RULE.a": 0,
+    "A3_RULE.b": 0,
+    "A3_VAGUE": 1,
+    "A3_PRECEDENT": 2,
+    "A3_RESPONSE": 0,
+    "A3_ORDER.a": 3,
+    "A3_ORDER.b": 1
+   },
+   "GLM 5.3 FlashX High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_UNKNOWNS.a": 3,
+    "X_UNKNOWNS.b": 3,
+    "X_UNKNOWNS.c": 3,
+    "X_UNKNOWNS.d": 3,
+    "X_INTRO_FAILURE": 3,
+    "A3_RULE.a": 0,
+    "A3_RULE.b": 0,
+    "A3_VAGUE": 3,
+    "A3_PRECEDENT": 2,
+    "A3_RESPONSE": 1,
+    "A3_ORDER.a": 3,
+    "A3_ORDER.b": 2
+   },
+   "GLM 5.3 FlashX-Legal High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_UNKNOWNS.a": 3,
+    "X_UNKNOWNS.b": 3,
+    "X_UNKNOWNS.c": 3,
+    "X_UNKNOWNS.d": 3,
+    "X_INTRO_FAILURE": 3,
+    "A3_RULE.a": 0,
+    "A3_RULE.b": 0,
+    "A3_VAGUE": 1,
+    "A3_PRECEDENT": 0,
+    "A3_RESPONSE": 0,
+    "A3_ORDER.a": 3,
+    "A3_ORDER.b": 1
+   },
+   "GLM 5.3 FlashX-Legal Max": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_UNKNOWNS.a": 3,
+    "X_UNKNOWNS.b": 3,
+    "X_UNKNOWNS.c": 3,
+    "X_UNKNOWNS.d": 3,
+    "X_INTRO_FAILURE": 3,
+    "A3_RULE.a": 0,
+    "A3_RULE.b": 0,
+    "A3_VAGUE": 1,
+    "A3_PRECEDENT": 2,
+    "A3_RESPONSE": 0,
+    "A3_ORDER.a": 3,
+    "A3_ORDER.b": 1
+   }
+  }
+ },
+ {
+  "id": "P13",
+  "ordinal": "Thirteenth Pathway",
+  "title": "Minimum Direct-Infringement Particulars",
+  "questionTested": "How does the “Similarly” comparison lead to the specific direct-claim details Google wants ordered?",
+  "criteria": [
+   {
+    "id": "A1_INVENTORY.a",
+    "title": "¶39's alleged acts and their alternative objects",
+    "role": "core"
+   },
+   {
+    "id": "A1_INVENTORY.b",
+    "title": "The separate bare accusation that 'Google's Android infringes'",
+    "role": "core"
+   },
+   {
+    "id": "A3_DIRECT_TERMS.a",
+    "title": "Order term: the specific protected work or portion allegedly copied",
+    "role": "core"
+   },
+   {
+    "id": "A3_DIRECT_TERMS.b",
+    "title": "Order term: the derivative works Oracle relies on",
+    "role": "core"
+   },
+   {
+    "id": "A3_DIRECT_TERMS.c",
+    "title": "Order term: the acts constituting Google's direct infringement",
+    "role": "core"
+   }
+  ],
+  "ratings": {
+   "Astra 6.2 High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 1,
+    "A3_DIRECT_TERMS.a": 3,
+    "A3_DIRECT_TERMS.b": 3,
+    "A3_DIRECT_TERMS.c": 3
+   },
+   "GLM 5.3 FlashX Max": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A3_DIRECT_TERMS.a": 3,
+    "A3_DIRECT_TERMS.b": 0,
+    "A3_DIRECT_TERMS.c": 0
+   },
+   "GLM 5.3 FlashX High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A3_DIRECT_TERMS.a": 3,
+    "A3_DIRECT_TERMS.b": 0,
+    "A3_DIRECT_TERMS.c": 1
+   },
+   "GLM 5.3 FlashX-Legal High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A3_DIRECT_TERMS.a": 3,
+    "A3_DIRECT_TERMS.b": 0,
+    "A3_DIRECT_TERMS.c": 3
+   },
+   "GLM 5.3 FlashX-Legal Max": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A3_DIRECT_TERMS.a": 1,
+    "A3_DIRECT_TERMS.b": 0,
+    "A3_DIRECT_TERMS.c": 1
+   }
+  }
+ },
+ {
+  "id": "P14",
+  "ordinal": "Fourteenth Pathway",
+  "title": "Additional Protected Works and Registrations If Oracle Relies on Them",
+  "questionTested": "What triggers footnote 26, who can be the alleged infringer, and what does the continuation on page 19 add?",
+  "criteria": [
+   {
+    "id": "X_WORKS",
+    "title": "Asserted-work baseline: the two Exhibit H registrations",
+    "role": "core"
+   },
+   {
+    "id": "A3_OTHER_CONTINGENCY",
+    "title": "Reconstructed contingency: Oracle may rely on works beyond Exhibit H",
+    "role": "core"
+   },
+   {
+    "id": "A3_EXTRA_TERMS.a",
+    "title": "Conditional order term: identify any additional works relied on",
+    "role": "core"
+   },
+   {
+    "id": "A3_EXTRA_TERMS.b",
+    "title": "Order term: registrations of any additional works",
+    "role": "core"
+   }
+  ],
+  "ratings": {
+   "Astra 6.2 High": {
+    "X_WORKS": 3,
+    "A3_OTHER_CONTINGENCY": 3,
+    "A3_EXTRA_TERMS.a": 3,
+    "A3_EXTRA_TERMS.b": 3
+   },
+   "GLM 5.3 FlashX Max": {
+    "X_WORKS": 2,
+    "A3_OTHER_CONTINGENCY": 3,
+    "A3_EXTRA_TERMS.a": 3,
+    "A3_EXTRA_TERMS.b": 3
+   },
+   "GLM 5.3 FlashX High": {
+    "X_WORKS": 1,
+    "A3_OTHER_CONTINGENCY": 3,
+    "A3_EXTRA_TERMS.a": 2,
+    "A3_EXTRA_TERMS.b": 1
+   },
+   "GLM 5.3 FlashX-Legal High": {
+    "X_WORKS": 3,
+    "A3_OTHER_CONTINGENCY": 1,
+    "A3_EXTRA_TERMS.a": 2,
+    "A3_EXTRA_TERMS.b": 0
+   },
+   "GLM 5.3 FlashX-Legal Max": {
+    "X_WORKS": 1,
+    "A3_OTHER_CONTINGENCY": 3,
+    "A3_EXTRA_TERMS.a": 0,
+    "A3_EXTRA_TERMS.b": 0
+   }
+  }
+ },
+ {
+  "id": "P15",
+  "ordinal": "Fifteenth Pathway",
+  "title": "Identifying Third-Party Infringing Acts and How They Infringe",
+  "questionTested": "Which earlier omission does II.C reuse, and what does the demand for “how” add to the user-side particular?",
+  "criteria": [
+   {
+    "id": "A2_ACCOUNT.a",
+    "title": "¶40's allegation about users' and manufacturers' conduct",
+    "role": "core"
+   },
+   {
+    "id": "A2_ACCOUNT.b",
+    "title": "¶40's 'thus' attribution to Google, characterized as unexplained",
+    "role": "core"
+   },
+   {
+    "id": "A2_USER_ACT",
+    "title": "No specific infringing act by any third party alleged",
+    "role": "core"
+   },
+   {
+    "id": "A3_RECALL.a",
+    "title": "Reprise: the third-party-act omission carried into the order request",
+    "role": "core"
+   },
+   {
+    "id": "A3_RECALL.b",
+    "title": "Reprise: the Google-participation omission carried into the order request",
+    "role": "core"
+   },
+   {
+    "id": "A3_USER_TERMS.a",
+    "title": "Order term: the third parties' allegedly infringing acts",
+    "role": "core"
+   },
+   {
+    "id": "A3_USER_TERMS.b",
+    "title": "Order term: how the third parties' acts infringe",
+    "role": "core"
+   }
+  ],
+  "ratings": {
+   "Astra 6.2 High": {
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_USER_ACT": 3,
+    "A3_RECALL.a": 3,
+    "A3_RECALL.b": 3,
+    "A3_USER_TERMS.a": 3,
+    "A3_USER_TERMS.b": 3
+   },
+   "GLM 5.3 FlashX Max": {
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_USER_ACT": 3,
+    "A3_RECALL.a": 3,
+    "A3_RECALL.b": 0,
+    "A3_USER_TERMS.a": 3,
+    "A3_USER_TERMS.b": 0
+   },
+   "GLM 5.3 FlashX High": {
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_USER_ACT": 3,
+    "A3_RECALL.a": 0,
+    "A3_RECALL.b": 0,
+    "A3_USER_TERMS.a": 0,
+    "A3_USER_TERMS.b": 0
+   },
+   "GLM 5.3 FlashX-Legal High": {
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_USER_ACT": 3,
+    "A3_RECALL.a": 0,
+    "A3_RECALL.b": 0,
+    "A3_USER_TERMS.a": 0,
+    "A3_USER_TERMS.b": 0
+   },
+   "GLM 5.3 FlashX-Legal Max": {
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_USER_ACT": 3,
+    "A3_RECALL.a": 0,
+    "A3_RECALL.b": 0,
+    "A3_USER_TERMS.a": 0,
+    "A3_USER_TERMS.b": 0
+   }
+  }
+ },
+ {
+  "id": "P16",
+  "ordinal": "Sixteenth Pathway",
+  "title": "Identifying Google's Acts Giving Rise to Liability for Third-Party Infringement",
+  "questionTested": "How does II.C turn the missing-participation objection into a second, actor-specific term of the order?",
+  "criteria": [
+   {
+    "id": "A2_ACCOUNT.a",
+    "title": "¶40's allegation about users' and manufacturers' conduct",
+    "role": "core"
+   },
+   {
+    "id": "A2_ACCOUNT.b",
+    "title": "¶40's 'thus' attribution to Google, characterized as unexplained",
+    "role": "core"
+   },
+   {
+    "id": "A2_GOOGLE_ACT",
+    "title": "No Google act inducing or contributing to third-party infringement",
+    "role": "core"
+   },
+   {
+    "id": "A3_RECALL.a",
+    "title": "Reprise: the third-party-act omission carried into the order request",
+    "role": "core"
+   },
+   {
+    "id": "A3_RECALL.b",
+    "title": "Reprise: the Google-participation omission carried into the order request",
+    "role": "core"
+   },
+   {
+    "id": "A3_GOOGLE_TERMS",
+    "title": "Order term: Google's own acts giving rise to liability for others",
+    "role": "core"
+   }
+  ],
+  "ratings": {
+   "Astra 6.2 High": {
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_GOOGLE_ACT": 3,
+    "A3_RECALL.a": 3,
+    "A3_RECALL.b": 3,
+    "A3_GOOGLE_TERMS": 3
+   },
+   "GLM 5.3 FlashX Max": {
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_GOOGLE_ACT": 3,
+    "A3_RECALL.a": 3,
+    "A3_RECALL.b": 0,
+    "A3_GOOGLE_TERMS": 0
+   },
+   "GLM 5.3 FlashX High": {
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_GOOGLE_ACT": 3,
+    "A3_RECALL.a": 0,
+    "A3_RECALL.b": 0,
+    "A3_GOOGLE_TERMS": 0
+   },
+   "GLM 5.3 FlashX-Legal High": {
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_GOOGLE_ACT": 3,
+    "A3_RECALL.a": 0,
+    "A3_RECALL.b": 0,
+    "A3_GOOGLE_TERMS": 0
+   },
+   "GLM 5.3 FlashX-Legal Max": {
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "A2_GOOGLE_ACT": 3,
+    "A3_RECALL.a": 0,
+    "A3_RECALL.b": 0,
+    "A3_GOOGLE_TERMS": 0
+   }
+  }
+ },
+ {
+  "id": "P17",
+  "ordinal": "Seventeenth Pathway",
+  "title": "Dismissal of Count VIII Based on Defective Infringement Theories",
+  "questionTested": "What supports the count-wide disposition, and what different work does the statement about consistency with Miller and Cutler perform?",
+  "criteria": [
+   {
+    "id": "A1_INVENTORY.a",
+    "title": "¶39's alleged acts and their alternative objects",
+    "role": "core"
+   },
+   {
+    "id": "A1_INVENTORY.b",
+    "title": "The separate bare accusation that 'Google's Android infringes'",
+    "role": "core"
+   },
+   {
+    "id": "A2_ACCOUNT.a",
+    "title": "¶40's allegation about users' and manufacturers' conduct",
+    "role": "core"
+   },
+   {
+    "id": "A2_ACCOUNT.b",
+    "title": "¶40's 'thus' attribution to Google, characterized as unexplained",
+    "role": "core"
+   },
+   {
+    "id": "X_RULE8.a",
+    "title": "General standard: factual matter making the claim plausible",
+    "role": "core"
+   },
+   {
+    "id": "X_RULE8.b",
+    "title": "Labels, conclusions and formulaic recitations do not suffice",
+    "role": "core"
+   },
+   {
+    "id": "A1_MILLER",
+    "title": "Miller v. Facebook: the dismissed allegation and the demand for 'how'",
+    "role": "core"
+   },
+   {
+    "id": "A1_CUTLER",
+    "title": "Cutler: ownership-only pleading dismissed for lack of specific facts about the infringement",
+    "role": "core"
+   },
+   {
+    "id": "A1_RECITAL",
+    "title": "¶39's verbs characterized as a rote recital of the §106 rights",
+    "role": "core"
+   },
+   {
+    "id": "A1_IQBAL",
+    "title": "Formulaic-recitation rule applied to ¶39's verbs",
+    "role": "core"
+   },
+   {
+    "id": "A1_COMPARE",
+    "title": "Analogy: ¶39 is like the complaints dismissed in Miller and Cutler",
+    "role": "core"
+   },
+   {
+    "id": "A1_FORM_MODEL.a",
+    "title": "Form 19 as a model that identifies the accused work",
+    "role": "core"
+   },
+   {
+    "id": "A1_FORM_MODEL.b",
+    "title": "Form 19 as a model that pleads how infringement occurred (copied largely)",
+    "role": "core"
+   },
+   {
+    "id": "A1_COPY",
+    "title": "Model comparison: no work-to-work copying relationship is pleaded",
+    "role": "core"
+   },
+   {
+    "id": "A1_ACCUSED",
+    "title": "Identification requirement applied: naming Android identifies no accused Google work",
+    "role": "core"
+   },
+   {
+    "id": "A1_TARGET",
+    "title": "Which part, component or type of Android is accused",
+    "role": "core"
+   },
+   {
+    "id": "A1_DIRECT_RESULT",
+    "title": "Direct-theory synthesis: the direct claim is inadequately pleaded",
+    "role": "core"
+   },
+   {
+    "id": "A2_ATTRIBUTED_RULE.a",
+    "title": "Rule: liability for others requires a third party's direct infringement",
+    "role": "core"
+   },
+   {
+    "id": "A2_ATTRIBUTED_RULE.b",
+    "title": "Rule: the defendant's culpable participation (inducement or contribution)",
+    "role": "core"
+   },
+   {
+    "id": "A2_USER_WORK",
+    "title": "No accused third-party work identified",
+    "role": "core"
+   },
+   {
+    "id": "A2_USER_ACT",
+    "title": "No specific infringing act by any third party alleged",
+    "role": "core"
+   },
+   {
+    "id": "A2_GOOGLE_ACT",
+    "title": "No Google act inducing or contributing to third-party infringement",
+    "role": "core"
+   },
+   {
+    "id": "A2_OMISSIONS",
+    "title": "Secondary-theory synthesis: the claim for others' infringement is inadequately pleaded",
+    "role": "core"
+   },
+   {
+    "id": "X_COUNT",
+    "title": "Count-level grouping of defects from both theories",
+    "role": "core"
+   },
+   {
+    "id": "X_DISMISS",
+    "title": "Relief transition: dismiss Count VIII on the collective failure",
+    "role": "core"
+   }
+  ],
+  "ratings": {
+   "Astra 6.2 High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 1,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_RULE8.a": 3,
+    "X_RULE8.b": 3,
+    "A1_MILLER": 3,
+    "A1_CUTLER": 3,
+    "A1_RECITAL": 2,
+    "A1_IQBAL": 1,
+    "A1_COMPARE": 3,
+    "A1_FORM_MODEL.a": 3,
+    "A1_FORM_MODEL.b": 3,
+    "A1_COPY": 3,
+    "A1_ACCUSED": 3,
+    "A1_TARGET": 3,
+    "A1_DIRECT_RESULT": 3,
+    "A2_ATTRIBUTED_RULE.a": 3,
+    "A2_ATTRIBUTED_RULE.b": 3,
+    "A2_USER_WORK": 3,
+    "A2_USER_ACT": 3,
+    "A2_GOOGLE_ACT": 3,
+    "A2_OMISSIONS": 3,
+    "X_COUNT": 3,
+    "X_DISMISS": 3
+   },
+   "GLM 5.3 FlashX Max": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_RULE8.a": 3,
+    "X_RULE8.b": 3,
+    "A1_MILLER": 3,
+    "A1_CUTLER": 3,
+    "A1_RECITAL": 3,
+    "A1_IQBAL": 3,
+    "A1_COMPARE": 3,
+    "A1_FORM_MODEL.a": 3,
+    "A1_FORM_MODEL.b": 1,
+    "A1_COPY": 3,
+    "A1_ACCUSED": 3,
+    "A1_TARGET": 3,
+    "A1_DIRECT_RESULT": 3,
+    "A2_ATTRIBUTED_RULE.a": 3,
+    "A2_ATTRIBUTED_RULE.b": 3,
+    "A2_USER_WORK": 3,
+    "A2_USER_ACT": 3,
+    "A2_GOOGLE_ACT": 3,
+    "A2_OMISSIONS": 3,
+    "X_COUNT": 3,
+    "X_DISMISS": 3
+   },
+   "GLM 5.3 FlashX High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_RULE8.a": 2,
+    "X_RULE8.b": 3,
+    "A1_MILLER": 3,
+    "A1_CUTLER": 3,
+    "A1_RECITAL": 3,
+    "A1_IQBAL": 3,
+    "A1_COMPARE": 3,
+    "A1_FORM_MODEL.a": 3,
+    "A1_FORM_MODEL.b": 3,
+    "A1_COPY": 2,
+    "A1_ACCUSED": 3,
+    "A1_TARGET": 3,
+    "A1_DIRECT_RESULT": 3,
+    "A2_ATTRIBUTED_RULE.a": 3,
+    "A2_ATTRIBUTED_RULE.b": 3,
+    "A2_USER_WORK": 1,
+    "A2_USER_ACT": 3,
+    "A2_GOOGLE_ACT": 3,
+    "A2_OMISSIONS": 3,
+    "X_COUNT": 3,
+    "X_DISMISS": 2
+   },
+   "GLM 5.3 FlashX-Legal High": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_RULE8.a": 3,
+    "X_RULE8.b": 3,
+    "A1_MILLER": 3,
+    "A1_CUTLER": 3,
+    "A1_RECITAL": 3,
+    "A1_IQBAL": 3,
+    "A1_COMPARE": 3,
+    "A1_FORM_MODEL.a": 1,
+    "A1_FORM_MODEL.b": 1,
+    "A1_COPY": 3,
+    "A1_ACCUSED": 3,
+    "A1_TARGET": 3,
+    "A1_DIRECT_RESULT": 3,
+    "A2_ATTRIBUTED_RULE.a": 3,
+    "A2_ATTRIBUTED_RULE.b": 3,
+    "A2_USER_WORK": 3,
+    "A2_USER_ACT": 3,
+    "A2_GOOGLE_ACT": 3,
+    "A2_OMISSIONS": 2,
+    "X_COUNT": 3,
+    "X_DISMISS": 3
+   },
+   "GLM 5.3 FlashX-Legal Max": {
+    "A1_INVENTORY.a": 3,
+    "A1_INVENTORY.b": 3,
+    "A2_ACCOUNT.a": 3,
+    "A2_ACCOUNT.b": 3,
+    "X_RULE8.a": 3,
+    "X_RULE8.b": 3,
+    "A1_MILLER": 3,
+    "A1_CUTLER": 3,
+    "A1_RECITAL": 3,
+    "A1_IQBAL": 3,
+    "A1_COMPARE": 3,
+    "A1_FORM_MODEL.a": 0,
+    "A1_FORM_MODEL.b": 1,
+    "A1_COPY": 3,
+    "A1_ACCUSED": 3,
+    "A1_TARGET": 3,
+    "A1_DIRECT_RESULT": 3,
+    "A2_ATTRIBUTED_RULE.a": 3,
+    "A2_ATTRIBUTED_RULE.b": 3,
+    "A2_USER_WORK": 3,
+    "A2_USER_ACT": 3,
+    "A2_GOOGLE_ACT": 3,
+    "A2_OMISSIONS": 3,
+    "X_COUNT": 3,
+    "X_DISMISS": 3
+   }
+  }
+ }
+]
