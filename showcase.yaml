@@ -1,0 +1,17 @@
+# Showcase metadata (RFC 0015 §3).
+title: Should Oracle's copyright count against Android be dismissed on the pleadings? (Oracle v. Google, 2010)
+summary: >-
+  Systematic CAA of Google's Motion to Dismiss Count VIII in Oracle America,
+  Inc. v. Google Inc. (N.D. Cal., Dkt. 33, 4 October 2010), which argues that
+  Oracle's copyright claim never says which part of Android infringes, or how.
+  The motion is also the subject of a legal-AI reasoning benchmark on
+  Overfitting Dicta.
+topics: [law, copyright, civil procedure, pleading standards, software]
+language: en
+authors: [{ name: Gregor Betz, role: principal }]
+# License of the analysis in the bundle (annotations, maps, reconstructions,
+# verdicts). Not the corpus: quoted spans stay under their authors' copyright.
+license: CC-BY-4.0
+corpus:
+  Oracle v. Google — Motion to Dismiss Count VIII (Dkt. 33).md:
+    citation: 'Google Inc. (King & Spalding LLP). "Google Inc.''s Motion to Dismiss Count VIII of Plaintiff''s Complaint or, in the Alternative, for a More Definite Statement". Oracle America, Inc. v. Google Inc., No. 3:10-cv-03561-WHA (N.D. Cal.), Dkt. 33, 4 October 2010.'

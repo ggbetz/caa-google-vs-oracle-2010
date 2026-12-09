@@ -102,7 +102,7 @@ Relation to the *systematic* profile:
 
 </details>
 
-**Licence note.** The corpus is a public court filing written by Google's counsel and obtained from Dockets.Justia.com. It is not covered by this repository's AGPL-3.0 licence. <!-- TODO before release: licence for showcase bundles (work/ and runs/), e.g. CC BY 4.0 except for the reproduced corpus text. -->
+**Licence note.** The corpus is a public court filing written by Google's counsel and obtained from Dockets.Justia.com. It is not covered by this repository's AGPL-3.0 licence. Showcase bundles attached to this repository's GitHub releases (the analysis in `work/` and the run logs in `runs/`) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), except for the corpus text they quote, which remains under its original terms.
 
 ---
 
