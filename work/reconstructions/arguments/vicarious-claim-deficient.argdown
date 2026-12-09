@@ -1,0 +1,104 @@
+/*
+  Logical reconstruction: <Vicarious Claim Deficient>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  - (1) [Count VIII's Operative Allegations] carries the same formula and
+    declarations as in direct-claim-deficient.argdown and vagueness-charge.argdown;
+    the ¶ 40 part is spelled out so the deficiency steps can use its parts. The
+    third-party omissions are derived (via (4),(6),(7)), not built into (1)/(2).
+  - The applied rule (10) is the element-omission rule restricted to the
+    vicarious theory; a count-level failure conclusion would equivocate on
+    AllElements (Count VIII pleads two theories, l. 159–161).
+  - (13) [Vicarious Claim Fails] is the premise the bridge argument <Count VIII
+    Fails to State a Claim> consumes (count-viii-fails-to-state-a-claim.argdown).
+  Source: Dkt. 33, § B.4 (l. 196–200); annotation span A-vicarious-claim-deficient (l. 198–200).
+*/
+
+<Vicarious Claim Deficient> {implicit_premises: [4,6,7]}
+
+(1) [Count VIII's Operative Allegations]: Count VIII's operative paragraphs allege only that Google copied, prepared, published and distributed copyrighted works, portions or derivative works (¶ 39) and that users must obtain and use copyrightable Java portions while Google induced, caused or materially contributed to their infringement (¶ 40), without identifying any specific Google work or type of work.
+{
+  formula: "(and (and not_wtype not_wholepart not_specific not_how android_only) (and ou_alleged induce_alleged (not other_tp_conduct)))"
+  declarations:
+    "(declare-sort C 0)": "complaints and counts pleading claims for relief"
+    "(declare-const cviii C)": "Count VIII of Oracle's Complaint (Dkt. 1)"
+    "(declare-const not_wtype Bool)": "the direct allegations do not identify the type of copyrighted work allegedly copied"
+    "(declare-const not_wholepart Bool)": "the direct allegations do not specify whether entire works, portions or derivative works are at issue"
+    "(declare-const not_specific Bool)": "the direct allegations do not identify any specific Google work — or even the type of Google material — allegedly created by the infringement"
+    "(declare-const not_how Bool)": "the direct allegations provide no facts suggesting how the alleged infringement occurred"
+    "(declare-const android_only Bool)": "the direct allegations allege only that 'Google's Android' infringes Oracle America's copyrights in Java"
+    "(declare-const ou_alleged Bool)": "¶ 40 alleges that users of Android, including device manufacturers, must obtain and use copyrightable portions of the Java platform or works derived therefrom to manufacture and use functioning Android devices"
+    "(declare-const induce_alleged Bool)": "¶ 40 alleges that Google induced, caused and materially contributed to the infringing acts of others by encouraging, inducing, allowing and assisting others to use, copy and distribute Oracle America's copyrightable works"
+    "(declare-const other_tp_conduct Bool)": "Count VIII alleges conduct of third parties other than obtaining and using copyrightable portions of the Java platform"
+}
+-- {"from": [1], "scheme": "Extraction from the pleading"} --
+(2) [Vicarious Allegations]: The allegations of Count VIII relating to vicarious liability are only that "users of Android, including device manufacturers, must obtain and use copyrightable portions of the Java platform or works derived therefrom to manufacture and use functioning Android devices" and that Google "has thus induced, caused, and materially contributed to the infringing acts of others by encouraging, inducing, allowing and assisting others to use, copy, and distribute Oracle America's copyrightable works" (Compl. ¶ 40).
+{
+  formula: "(and ou_alleged induce_alleged (not other_tp_conduct))"
+}
+(3) [Obtain-and-Use Not §106]: Neither "obtaining" nor "using" copyrightable material is among the exclusive rights of a copyright owner under 17 U.S.C. § 106.
+{
+  formula: "(not infringing_conduct)"
+  declarations:
+    "(declare-const infringing_conduct Bool)": "obtaining and using copyrightable material is, as such, an act of infringement under 17 U.S.C. § 106"
+}
+(4) The obtain-and-use allegation is ¶ 40's sole allegation of third-party conduct. // presupposed by the reading of ¶ 40 as the count's only third-party-conduct allegation
+{
+  formula: "(=> (and ou_alleged (not other_tp_conduct)) ou_only)"
+  declarations:
+    "(declare-const ou_only Bool)": "the only conduct Count VIII alleges of third parties is that they obtain and use copyrightable portions of the Java platform"
+}
+-- {"from": [2,3,4], "scheme": "Subsumption under § 106"} --
+(5) [No Third-Party Infringing Conduct]: The only conduct Count VIII alleges of third parties is that they obtain and use copyrightable portions of the Java platform — conduct that is not, as such, an act of infringement under § 106.
+{
+  formula: "(and ou_only (not infringing_conduct))"
+}
+(6) A count whose third-party allegations say only that users obtain and use copyrightable portions of a platform, and that the defendant induced the infringing acts of others, identifies no works of third parties that allegedly infringe, no specific acts of third parties that allegedly infringe, and no acts of the defendant that allegedly induced or contributed to any such infringement. // unpacking of the "alleges only" character of the ¶ 40 allegations
+{
+  formula: "(=> (and ou_alleged induce_alleged) (and (not tp_works_identified) (not tp_acts_identified) (not google_acts_identified)))"
+  declarations:
+    "(declare-const tp_works_identified Bool)": "Count VIII identifies works of third parties that allegedly infringe the Asserted Copyrights"
+    "(declare-const tp_acts_identified Bool)": "Count VIII identifies specific acts of third parties that allegedly infringe Oracle's copyright rights"
+    "(declare-const google_acts_identified Bool)": "Count VIII identifies acts of Google that allegedly induced or contributed to any such infringement"
+}
+(7) Since the only third-party conduct a count alleges is obtaining and using copyrightable material, which is not as such an act of infringement, and the count identifies no acts of Google that allegedly induced or contributed to third-party infringement, the count pleads neither acts of infringement of the Asserted Copyrights by a third party nor Google's knowledge and inducement of such acts. // presupposed by the element readings of the third-party-acts and inducement requirements
+{
+  formula: "(=> (and ou_only (not infringing_conduct) (not google_acts_identified)) (not (and tp_infr_pledged ind_pledged)))"
+  declarations:
+    "(declare-const tp_infr_pledged Bool)": "Count VIII pleads acts of infringement of the Asserted Copyrights by a third party"
+    "(declare-const ind_pledged Bool)": "Count VIII pleads knowledge and inducement of acts of infringement of the Asserted Copyrights by Google"
+}
+-- {"from": [2,6], "scheme": "Reading of the pleading's content"} --
+(8) [No Identifying Facts Vicarious]: Count VIII identifies no works of third parties that allegedly infringe the Asserted Copyrights, no specific acts of any third parties that allegedly infringe Oracle's copyright rights, and no acts of Google that allegedly induced or contributed to any such infringement.
+{
+  formula: "(and (not tp_works_identified) (not tp_acts_identified) (not google_acts_identified))"
+}
+(9) [Vicarious Liability Elements]: A claim for vicarious liability for copyright infringement requires the plaintiff to plead acts of infringement of the Asserted Copyrights by a third party, and knowledge and inducement of those acts by the defendant; hence a count that pleads all elements of the vicarious-liability claim pleads such third-party acts of infringement and Google's knowledge and inducement of them. // Perfect 10 v. Visa Int'l Service Ass'n (l. 198), which supports the "requires" direction
+{
+  formula: "(=> (AllElementsVicarious cviii) (and tp_infr_pledged ind_pledged))"
+  declarations:
+    "(declare-fun AllElementsVicarious (C) Bool)": "x pleads all elements of the vicarious-liability claim for copyright infringement"
+}
+(10) [Element Omission Fails, Vicarious]: A complaint that fails to plead one of the elements of the vicarious-liability claim for copyright infringement fails to state that claim under Rule 8(a)(2) as construed by Twombly and Iqbal. // element-omission rule restricted to the vicarious theory; see <Twombly/Iqbal Pleading Standard>
+{
+  formula: "(forall ((x C)) (=> (not (AllElementsVicarious x)) (FailsVicarious x)))"
+  declarations:
+    "(declare-fun FailsVicarious (C) Bool)": "x fails to state a claim for vicarious copyright liability under Rule 8(a)(2) as construed by Twombly and Iqbal"
+}
+-- {"from": [5,7,8], "scheme": "Modus ponens over the element readings"} --
+(11) [Elements Not Pledged]: Count VIII pleads neither acts of infringement of the Asserted Copyrights by a third party nor Google's knowledge and inducement of such acts.
+{
+  formula: "(not (and tp_infr_pledged ind_pledged))"
+}
+-- {"from": [9,11], "scheme": "Modus tollens (contrapositive of the element requirement)"} --
+(12) [Vicarious Elements Omitted]: Count VIII does not plead all elements of the vicarious-liability claim for copyright infringement.
+{
+  formula: "(not (AllElementsVicarious cviii))"
+}
+-- {"from": [10,12], "scheme": "Universal instantiation (rule application)"} --
+(13) [Vicarious Claim Fails]: Count VIII fails to state a claim for vicarious copyright liability under Rule 8(a)(2) as construed by Twombly and Iqbal.
+{
+  formula: "(FailsVicarious cviii)"
+}
+
+// Grounds [Count VIII's Operative Allegations] → <Vicarious Claim Deficient>
+// (same statement: premise (1)).

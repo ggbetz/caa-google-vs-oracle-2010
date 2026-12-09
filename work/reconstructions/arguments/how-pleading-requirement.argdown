@@ -1,0 +1,75 @@
+/*
+  Logical reconstruction: <How-Pleading Requirement>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  M5: restructured for formalization (fine-scale chain, shared vocabulary).
+  Changes vs. the M4 pilot, forced by the deductive standard (spec: premises
+  must be jointly sufficient and each non-redundant):
+  - (2) [Copyright How Precedent] is now stated as the rule the Miller/Cutler
+    dismissal practice establishes in this district (precedent-as-rule).
+  - The precedent and the model form jointly ground [Copyright Pleading
+    Requirement] (5) via the implicit model-form-normativity premise (4).
+  - Premise (1) [Iqbal Pleading Standard] is the same statement as conclusion
+    (3) of twombly-iqbal-pleading-standard.argdown (same formula).
+  - (8) [Copyright How-Pleading Requirement] is the general count-level rule the
+    Direct Claim Deficient reconstruction applies only as its direct-theory
+    instance (premise (10) of direct-claim-deficient.argdown).
+  Source: Dkt. 33, § B.2 (l. 169–175).
+*/
+
+<How-Pleading Requirement> {implicit_premises: [4,6,7]}
+
+(1) [Iqbal Pleading Standard]: A complaint that offers only labels and conclusions or a formulaic recitation of the elements of a cause of action, without factual matter making the claim plausible on its face, fails to state a claim under Rule 8(a)(2) as construed by Twombly and Iqbal.
+{
+  formula: "(forall ((x C)) (=> (LabelsOnly x) (Fails8 x)))"
+  declarations:
+    "(declare-sort C 0)": "complaints and counts pleading claims for relief"
+    "(declare-fun LabelsOnly (C) Bool)": "x offers only labels and conclusions, or a formulaic recitation of the elements of a cause of action"
+    "(declare-fun Fails8 (C) Bool)": "x fails to state a claim under Rule 8(a)(2) as construed by Twombly and Iqbal"
+}
+(2) [Copyright How Precedent]: In this district, applying Twombly and Iqbal, copyright infringement complaints that do not include any factual allegations regarding how the defendant allegedly infringed the plaintiff's copyright fail to state a claim (Miller v. Facebook; Cutler v. Enzymes).
+{
+  formula: "(forall ((x C)) (=> (and (CP x) (not (H x))) (Fails8 x)))"
+  declarations:
+    "(declare-fun CP (C) Bool)": "x is a complaint for copyright infringement"
+    "(declare-fun H (C) Bool)": "x includes factual allegations regarding how the defendant allegedly infringed the plaintiff's copyright"
+  note: "precedent-as-rule: the Miller/Cutler dismissal practice read as the district rule it establishes (flagged in the M5 report)"
+}
+(3) [Form 19 Model]: The model copyright complaint in the Federal Rules (Form 19) identifies the copyrighted work, identifies the allegedly infringing work, and explains how the alleged infringement occurred.
+{
+  formula: "(and f19_w f19_iw f19_how)"
+  declarations:
+    "(declare-const f19_w Bool)": "the model copyright complaint (Form 19) identifies the copyrighted work"
+    "(declare-const f19_iw Bool)": "the model complaint (Form 19) identifies the allegedly infringing work"
+    "(declare-const f19_how Bool)": "the model complaint (Form 19) explains how the alleged infringement occurred"
+}
+(4) What the Federal Rules' model complaint for a cause of action exemplifies as its factual core is required for properly pleading that cause of action in this district. // presupposed by the argument's use of Form 19 as the pleading model
+{
+  formula: "(=> (and f19_w f19_iw f19_how) (forall ((x C)) (=> (CP x) (=> (Proper x) (and (W x) (I x) (H x))))))"
+  declarations:
+    "(declare-fun Proper (C) Bool)": "x is properly pleaded (satisfies the requirements of proper pleading for the claim it asserts)"
+    "(declare-fun W (C) Bool)": "x contains factual allegations identifying the works in which a valid copyright is claimed"
+    "(declare-fun I (C) Bool)": "x contains factual allegations identifying the allegedly infringing work"
+}
+-- {"from": [3,4], "scheme": "Model-form instantiation"} --
+(5) [Copyright Pleading Requirement]: Proper pleading of copyright infringement requires factual allegations that identify the works in which a valid copyright is claimed, the allegedly infringing work, and how the infringement occurred.
+{
+  formula: "(forall ((x C)) (=> (CP x) (=> (Proper x) (and (W x) (I x) (H x)))))"
+}
+(6) A copyright complaint that recites only the elements of the cause of action either includes no factual allegations regarding how the defendant allegedly infringed, or does not identify the works in which a valid copyright is claimed and the allegedly infringing work. // unpacking of "recites only the elements, without the identifying factual allegations"; stated as a disjunction for the case analysis below (its full reading — lacking all three — is stronger and also true)
+{
+  formula: "(forall ((x C)) (=> (and (CP x) (RecitesOnly x)) (or (not (H x)) (not (and (W x) (I x))))))"
+  declarations:
+    "(declare-fun RecitesOnly (C) Bool)": "x recites only the elements of the cause of action, without factual allegations identifying the works in which a valid copyright is claimed, the allegedly infringing work, and how the infringement occurred"
+}
+(7) A copyright complaint that is not properly pleaded, alleges how infringement occurred, and does not identify the works in which a valid copyright is claimed or the allegedly infringing work, offers only labels and conclusions — a formulaic recitation of the elements of the cause of action. // presupposed by the Twombly/Iqbal characterization of formulaic pleading
+{
+  formula: "(forall ((x C)) (=> (and (CP x) (not (Proper x)) (H x) (not (and (W x) (I x)))) (LabelsOnly x)))"
+}
+-- {"from": [1,2,5,6,7], "scheme": "Legal rule application (case analysis over the pleading's deficiencies)"} --
+(8) [Copyright How-Pleading Requirement]: A complaint for copyright infringement that recites only the elements of the cause of action, without factual allegations identifying the works in which a valid copyright is claimed, the allegedly infringing work, and how the infringement occurred, fails to state a claim.
+{
+  formula: "(forall ((x C)) (=> (and (CP x) (RecitesOnly x)) (Fails8 x)))"
+}
+
+// The rule of conclusion (8) is specialized to the direct theory in
+// direct-theory-specialization-how-pleading.argdown (implicit bridge premises).

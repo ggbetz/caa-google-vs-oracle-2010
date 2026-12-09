@@ -1,0 +1,53 @@
+/*
+  Logical reconstruction: <Direct-Theory Specialization of the How-Pleading Requirement>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  - (1) [Copyright How-Pleading Requirement] is statement (8) of
+    how-pleading-requirement.argdown (same statement and formula).
+  - (4) [How-Pleading Rule, Direct Theory] is statement (10) of
+    direct-claim-deficient.argdown (same statement and formula); it is premise
+    (10) there, so this argument's conclusion supports that reconstruction.
+  - The specialization is carried by two implicit bridge premises: (2) states
+    that the direct-infringement theory is among the causes of action the
+    general how-pleading requirement governs (recitation-only for the direct
+    theory is a recitation-only instance of the general condition); (3) states
+    the trivial direction that failing to state a claim under Rule 8 entails
+    failing to state the direct-infringement claim. With these, the inference
+    from (1) to (4) is an entailment — unlike the bare rule-specialization
+    step flagged in how-pleading-requirement.argdown.
+  Source: Dkt. 33, § B.2/B.3 (the bridge is reconstructive, not textual).
+*/
+
+<Direct-Theory Specialization of the How-Pleading Requirement> {implicit_premises: [2,3]}
+
+(1) [Copyright How-Pleading Requirement]: A complaint for copyright infringement that recites only the elements of the cause of action, without factual allegations identifying the works in which a valid copyright is claimed, the allegedly infringing work, and how the infringement occurred, fails to state a claim.
+{
+  formula: "(forall ((x C)) (=> (and (CP x) (RecitesOnly x)) (Fails8 x)))"
+  declarations:
+    "(declare-sort C 0)": "complaints and counts pleading claims for relief"
+    "(declare-fun CP (C) Bool)": "x is a complaint for copyright infringement"
+    "(declare-fun RecitesOnly (C) Bool)": "x recites only the elements of the cause of action, without factual allegations identifying the works in which a valid copyright is claimed, the allegedly infringing work, and how the infringement occurred"
+    "(declare-fun Fails8 (C) Bool)": "x fails to state a claim under Rule 8(a)(2) as construed by Twombly and Iqbal"
+}
+(2) The direct-infringement theory of copyright infringement is among the causes of action the copyright how-pleading requirement governs: a complaint for copyright infringement whose direct-infringement allegations recite only the elements of the direct-infringement cause of action, without factual allegations identifying the works in which a valid copyright is claimed, the allegedly infringing work, and how the infringement occurred, is a complaint for copyright infringement that recites only the elements of the cause of action, without those factual allegations. // implicit: specialization of the general requirement to the direct theory
+{
+  formula: "(forall ((x C)) (=> (and (CP x) (RecitesOnlyDirect x)) (RecitesOnly x)))"
+  declarations:
+    "(declare-fun RecitesOnlyDirect (C) Bool)": "x's direct-infringement allegations recite only the elements of the direct-infringement cause of action, without factual allegations identifying the works in which a valid copyright is claimed, the allegedly infringing work, and how the infringement occurred"
+}
+(3) A complaint that fails to state a claim under Rule 8(a)(2) as construed by Twombly and Iqbal fails to state the direct-infringement claim under Rule 8(a)(2) as construed by Twombly and Iqbal. // implicit: trivial direction of the theory-level reading of "fails to state a claim"
+{
+  formula: "(forall ((x C)) (=> (Fails8 x) (FailsDirect x)))"
+  declarations:
+    "(declare-fun FailsDirect (C) Bool)": "x fails to state a claim for direct copyright infringement under Rule 8(a)(2) as construed by Twombly and Iqbal"
+}
+-- {"from": [1,2,3], "scheme": "Rule specialization (universal instantiation with predicate specialization)"} --
+(4) [How-Pleading Rule, Direct Theory]: A complaint for copyright infringement whose direct-infringement allegations recite only the elements of the direct-infringement cause of action, without factual allegations identifying the works in which a valid copyright is claimed, the allegedly infringing work, and how the infringement occurred, fails to state the direct-infringement claim under Rule 8(a)(2) as construed by Twombly and Iqbal. // direct-theory instance of the general how-pleading requirement
+{
+  formula: "(forall ((x C)) (=> (and (CP x) (RecitesOnlyDirect x)) (FailsDirect x)))"
+}
+
+// Grounds <How-Pleading Requirement> + <Direct-Theory Specialization of the
+// How-Pleading Requirement> (same statement: premise (1) is its conclusion (8)).
+// Grounds <Direct-Theory Specialization of the How-Pleading Requirement> +>
+// <Direct Claim Deficient> (same statement: conclusion (4) is its premise (10);
+// the entailment holds here via the bridge premises (2) and (3)).

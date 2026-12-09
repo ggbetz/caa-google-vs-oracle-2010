@@ -11,3 +11,14 @@ owner: reconstructor
 */
 
 @include(map.argdown)
+@include(arguments/twombly-iqbal-pleading-standard.argdown)
+@include(arguments/how-pleading-requirement.argdown)
+@include(arguments/direct-theory-specialization-how-pleading.argdown)
+@include(arguments/direct-claim-deficient.argdown)
+@include(arguments/vicarious-claim-deficient.argdown)
+@include(arguments/count-viii-fails-to-state-a-claim.argdown)
+@include(arguments/no-discovery-excuse.argdown)
+@include(arguments/irony-argument.argdown)
+@include(arguments/rule-12e-more-definite-statement.argdown)
+@include(arguments/vagueness-charge.argdown)
+@include(arguments/inexcusable-pleading-failure.argdown)

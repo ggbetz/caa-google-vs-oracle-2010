@@ -1,0 +1,62 @@
+/*
+  Logical reconstruction: <Rule 12(e) More Definite Statement>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  M5: formalized (root-adjacent via [More Definite Statement Alternative];
+  shared vocabulary). (1) [Vagueness of Count VIII] is the same statement as
+  conclusion (6) of vagueness-charge.argdown (same formula and declarations).
+  Source: Dkt. 33, § C (l. 202–208); annotation span A-rule-12e-more-definite-statement.
+  Notes:
+  - Rests on the shared vagueness facts via [Vagueness of Count VIII] (map
+    premise), per RFC 0001, decision 3.
+  - The conclusion is conditional ("If the Court does not dismiss …"), matching
+    the alternative-relief structure of the Conclusion (l. 212).
+*/
+
+<Rule 12(e) More Definite Statement> {implicit_premises: [2,5,6]}
+
+(1) [Vagueness of Count VIII]: Count VIII is so vague and general that Google cannot determine from the Complaint which portion or portions of the Android platform are the subject of the copyright infringement claim, how Google allegedly infringed the Asserted Copyrights, how any users of the Android platform may have allegedly infringed the Asserted Copyrights, or how Google allegedly encouraged, induced, caused or materially contributed to any acts of copyright infringement by any such other parties.
+{
+  formula: "vague_cviii"
+  declarations:
+    "(declare-const vague_cviii Bool)": "Count VIII is so vague and general that Google cannot determine from the Complaint which portion of the Android platform is accused, how Google allegedly infringed the Asserted Copyrights, how users allegedly infringed, or how Google allegedly encouraged, induced, caused or materially contributed to third-party infringement"
+}
+(2) A pleading of which Google cannot determine these matters is so vague or ambiguous that Google cannot reasonably prepare a responsive pleading. // presupposed by the Rule 12(e) standard as applied to these facts
+{
+  formula: "(=> vague_cviii cannot_respond)"
+  declarations:
+    "(declare-const cannot_respond Bool)": "Count VIII is so vague or ambiguous that Google cannot reasonably prepare a responsive pleading"
+}
+(3) [Rule 12(e) Standard]: Federal Rule of Civil Procedure 12(e) allows a party to move for a more definite statement when a pleading is so vague or ambiguous that the party cannot reasonably prepare a response.
+{
+  formula: "(=> cannot_respond mds_available)"
+  declarations:
+    "(declare-const mds_available Bool)": "a more definite statement may be ordered under Fed. R. Civ. P. 12(e)"
+}
+(4) [Sega Precedent]: This district has found a more definite statement to be appropriate relief in a copyright case where the complaint is impermissibly vague regarding the alleged claim of infringement, ordering specification of the particular works subject to the copyright claim, the acts constituting infringement, and the dates the infringement occurred. // Sega Enters. v. Accolade
+{
+  formula: "(=> sega_vague mds_appropriate)"
+  declarations:
+    "(declare-const sega_vague Bool)": "the complaint is impermissibly vague regarding the alleged claim of infringement"
+    "(declare-const mds_appropriate Bool)": "a more definite statement is appropriate relief, ordering specification of the particular works subject to the copyright claim, the acts constituting infringement, and the dates the infringement occurred"
+}
+(5) If Google cannot determine from a pleading which portion of the platform is accused, how Google allegedly infringed, how users allegedly infringed, or how Google allegedly contributed to third-party infringement, the pleading is impermissibly vague regarding the alleged claim of infringement. // presupposed by the application of the Sega standard to these facts
+{
+  formula: "(=> cannot_respond sega_vague)"
+}
+(6) If a more definite statement is available and appropriate relief, then, if the Court does not dismiss the count, it should order the pleading party to file a more definite statement. // presupposed by the alternative-relief structure of the Conclusion (l. 212)
+{
+  formula: "(=> (and mds_available mds_appropriate) (=> (not court_dismisses) mds_ordered))"
+  declarations:
+    "(declare-const court_dismisses Bool)": "the Court dismisses Count VIII"
+    "(declare-const mds_ordered Bool)": "the Court orders Oracle to file a more definite statement under Fed. R. Civ. P. 12(e)"
+}
+-- {"from": [1,2,3,4,5,6], "scheme": "Legal rule application (Rule 12(e) + Sega)"} --
+(7) [More Definite Statement Alternative]: If the Court does not dismiss Count VIII, it should order Oracle to file a more definite statement under Fed. R. Civ. P. 12(e). // same statement as the central claim node [More Definite Statement Alternative]; content: identifying at a minimum any specific "copyrighted work" or "portion thereof" that Google allegedly copied or distributed, any "derivative works" known to Oracle that form the basis of its claim, the acts constituting the alleged infringement by Google, the alleged acts of third parties that Oracle believes infringe the Asserted Copyrights and how such acts infringe, and the acts of Google that Oracle believes make Google liable for any such alleged infringement
+{
+  formula: "(=> (not court_dismisses) mds_ordered)"
+}
+
+// Grounds <Rule 12(e) More Definite Statement> +> [More Definite Statement
+// Alternative] (same statement: conclusion (7)).
+// Grounds [Vagueness of Count VIII] +> <Rule 12(e) More Definite Statement>
+// (same statement: premise (1)).

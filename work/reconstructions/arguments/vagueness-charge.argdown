@@ -1,0 +1,73 @@
+/*
+  Logical reconstruction: <Vagueness Charge>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  - (2) [Android Open-Source Platform] and (3) [Count VIII's Operative
+    Allegations] carry the same formulas and declarations as in
+    no-discovery/irony feeders, direct-claim-deficient.argdown and
+    vicarious-claim-deficient.argdown; (5) is the same statement as premise (1)
+    of rule-12e-more-definite-statement.argdown.
+  Source: Dkt. 33, § I Introduction (l. 105–110); the conclusion is the claim
+  C-vagueness-count-viii (l. 105–110).
+  Note: the Introduction offers only the framing "seeks to assert a claim
+  against some unidentified portion of the Android 'platform', which includes a
+  variety of different types of materials" as its reason; the connecting
+  premise (5) makes the whole–part inference explicit and is implicit in the
+  text. Premise (4) — the Complaint's ¶ 12 reference to the Dalvik VM without
+  specifically accusing it — feeds the whole–part/aggregation inference in (5).
+*/
+
+<Vagueness Charge> {implicit_premises: [5]}
+
+(1) [Unidentified Portion Accused]: Count VIII of Oracle's Complaint seeks to assert a claim of copyright infringement against some unidentified portion of the Android "platform" — the Complaint alleges only that "Google's Android" infringes, without identifying which portion or portions of the platform are the subject of the claim.
+{
+  formula: "unid_portion"
+  declarations:
+    "(declare-const unid_portion Bool)": "Count VIII seeks to assert a claim of copyright infringement against some unidentified portion of the Android 'platform' — the Complaint alleges only that 'Google's Android' infringes, without identifying which portion or portions of the platform are the subject of the claim"
+}
+(2) [Android Open-Source Platform]: Android is a publicly available, open-source platform of over 11 million lines of code and thousands of components; the source code and documentation needed to implement its core features — the overwhelming majority of the Android source code and its supporting documentation — are publicly downloadable, the exceptions being peripheral to the core platform.
+{
+  formula: "android_open"
+  declarations:
+    "(declare-const android_open Bool)": "Android is a publicly available, open-source platform of over 11 million lines of code and thousands of components; the source code and documentation needed to implement its core features — the overwhelming majority of the Android source code and its supporting documentation — are publicly downloadable, the exceptions being peripheral to the core platform"
+}
+(3) [Count VIII's Operative Allegations]: Count VIII's operative paragraphs allege only that Google copied, prepared, published and distributed copyrighted works, portions or derivative works (¶ 39) and that users must obtain and use copyrightable Java portions while Google induced, caused or materially contributed to their infringement (¶ 40), without identifying any specific Google work or type of work.
+{
+  formula: "(and (and not_wtype not_wholepart not_specific not_how android_only) (and ou_alleged induce_alleged (not other_tp_conduct)))"
+  declarations:
+    "(declare-sort C 0)": "complaints and counts pleading claims for relief"
+    "(declare-const cviii C)": "Count VIII of Oracle's Complaint (Dkt. 1)"
+    "(declare-const not_wtype Bool)": "the direct allegations do not identify the type of copyrighted work allegedly copied"
+    "(declare-const not_wholepart Bool)": "the direct allegations do not specify whether entire works, portions or derivative works are at issue"
+    "(declare-const not_specific Bool)": "the direct allegations do not identify any specific Google work — or even the type of Google material — allegedly created by the infringement"
+    "(declare-const not_how Bool)": "the direct allegations provide no facts suggesting how the alleged infringement occurred"
+    "(declare-const android_only Bool)": "the direct allegations allege only that 'Google's Android' infringes Oracle America's copyrights in Java"
+    "(declare-const ou_alleged Bool)": "¶ 40 alleges that users of Android, including device manufacturers, must obtain and use copyrightable portions of the Java platform or works derived therefrom to manufacture and use functioning Android devices"
+    "(declare-const induce_alleged Bool)": "¶ 40 alleges that Google induced, caused and materially contributed to the infringing acts of others by encouraging, inducing, allowing and assisting others to use, copy and distribute Oracle America's copyrightable works"
+    "(declare-const other_tp_conduct Bool)": "Count VIII alleges conduct of third parties other than obtaining and using copyrightable portions of the Java platform"
+}
+(4) [Dalvik Not Specifically Accused]: The Complaint ¶ 12 references the Dalvik VM but does not specifically accuse it of infringing the Asserted Copyrights.
+{
+  formula: "dalvik_not_accused"
+  declarations:
+    "(declare-const dalvik_not_accused Bool)": "the Complaint ¶ 12 references the Dalvik VM but does not specifically accuse it of infringing the Asserted Copyrights"
+}
+(5) If a count accuses only an unidentified portion of a platform comprising over 11 million lines of code and thousands of components of many different types (software code, computer programs, specifications, reference materials, developer tools and resources), does not specifically accuse the Dalvik VM — the component of the platform it references — and its operative paragraphs allege only generic copying and generic user conduct, then it is so vague and general that a defendant cannot determine from it which portion of the platform is accused, how it allegedly infringed, how users allegedly infringed, or how it allegedly encouraged, induced, caused or materially contributed to third-party infringement. // presupposed by the Introduction's framing
+{
+  formula: "(=> (and unid_portion android_open dalvik_not_accused (and not_wtype not_wholepart not_specific not_how android_only) (and ou_alleged induce_alleged (not other_tp_conduct))) vague_cviii)"
+  declarations:
+    "(declare-const vague_cviii Bool)": "Count VIII is so vague and general that Google cannot determine from the Complaint which portion of the Android platform is accused, how Google allegedly infringed the Asserted Copyrights, how users allegedly infringed, or how Google allegedly encouraged, induced, caused or materially contributed to third-party infringement"
+}
+-- {"from": [1,2,3,4,5], "scheme": "Whole–part inference + aggregation"} --
+(6) [Vagueness of Count VIII]: Count VIII is so vague and general that Google cannot determine from the Complaint which portion or portions of the Android platform are the subject of the copyright infringement claim, how Google allegedly infringed the Asserted Copyrights, how any users of the Android platform may have allegedly infringed the Asserted Copyrights, or how Google allegedly encouraged, induced, caused or materially contributed to any acts of copyright infringement by any such other parties.
+{
+  formula: "vague_cviii"
+}
+
+// Grounds [Count VIII's Operative Allegations] +> <Vagueness Charge> and
+// [Android Open-Source Platform] +> <Vagueness Charge> (same statements:
+// premises (3) and (2)).
+// Grounds <Vagueness Charge> +> [Vagueness of Count VIII] (same statement:
+// conclusion (6)).
+// Grounds the map edge [Dalvik Not Specifically Accused] +>
+// [Vagueness of Count VIII] at premise level only (same statement: premise (4),
+// feeding the aggregation in (5)); the claim-to-claim entailment fails.

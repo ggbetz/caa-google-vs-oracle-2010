@@ -1,0 +1,65 @@
+/*
+  Logical reconstruction: <Count VIII Fails to State a Claim> (bridge argument).
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  M5: formalized (fine-scale chain, shared vocabulary). Premises are the
+  conclusions of <Direct Claim Deficient> ([Direct Claim Fails], its (11)) and
+  <Vicarious Claim Deficient> ([Vicarious Claim Fails], its (13)); conclusion
+  echoes the Conclusion, l. 212.
+  Notes:
+  - Consumes [Direct Claim Fails] and [Vicarious Claim Fails]: grounded support
+    edges <Direct Claim Deficient> +> this argument and <Vicarious Claim
+    Deficient> +> this argument.
+  - NEW CLAIM LABEL for the mapper: [Count VIII Fails to State a Claim on Both
+    Theories] appears here as intermediate conclusion (5); the map currently
+    routes the bridge's support directly into [Dismiss Count VIII]. Either add
+    the claim node and re-route (bridge → claim → dismissal), or keep the direct
+    edge, which is grounded by the final inference below (premises (5),(6) → (7)).
+*/
+
+<Count VIII Fails to State a Claim> {implicit_premises: [4,6]}
+
+(1) [Direct Claim Fails]: Count VIII fails to state a claim for direct copyright infringement under Rule 8(a)(2) as construed by Twombly and Iqbal.
+{
+  formula: "(FailsDirect cviii)"
+  declarations:
+    "(declare-sort C 0)": "complaints and counts pleading claims for relief"
+    "(declare-const cviii C)": "Count VIII of Oracle's Complaint (Dkt. 1)"
+    "(declare-fun FailsDirect (C) Bool)": "x fails to state a claim for direct copyright infringement under Rule 8(a)(2) as construed by Twombly and Iqbal"
+}
+(2) [Vicarious Claim Fails]: Count VIII fails to state a claim for vicarious copyright liability under Rule 8(a)(2) as construed by Twombly and Iqbal.
+{
+  formula: "(FailsVicarious cviii)"
+  declarations:
+    "(declare-fun FailsVicarious (C) Bool)": "x fails to state a claim for vicarious copyright liability under Rule 8(a)(2) as construed by Twombly and Iqbal"
+}
+(3) Count VIII pleads no theory of copyright infringement against Google other than the direct-infringement theory (¶ 39) and the vicarious-liability theory (¶ 40). // presupposed by the two-theories reading (RFC 0001, decision 4)
+{
+  formula: "only_two_theories"
+  declarations:
+    "(declare-const only_two_theories Bool)": "Count VIII pleads no theory of copyright infringement against Google other than the direct-infringement theory (¶ 39) and the vicarious-liability theory (¶ 40)"
+}
+(4) If a count pleads only the direct-infringement and vicarious-liability theories of copyright infringement, and it fails to state a claim for each of them under Rule 8(a)(2) as construed by Twombly and Iqbal, then it fails to state a claim for copyright infringement under that rule. // presupposed by the aggregation over the pleaded theories
+{
+  formula: "(=> (and (FailsDirect cviii) (FailsVicarious cviii) only_two_theories) (Fails8 cviii))"
+  declarations:
+    "(declare-fun Fails8 (C) Bool)": "x fails to state a claim under Rule 8(a)(2) as construed by Twombly and Iqbal"
+}
+-- {"from": [1,2,3,4], "scheme": "Aggregation over pleaded theories"} --
+(5) [Count VIII Fails to State a Claim on Both Theories]: Count VIII fails to state a claim for copyright infringement under Fed. R. Civ. P. 8(a)(2) as construed by Twombly and Iqbal.
+{
+  formula: "(Fails8 cviii)"
+}
+(6) The Court should dismiss a count of a complaint that fails to state a claim under Rule 8(a)(2). // normative bridge from pleading failure to requested relief
+{
+  formula: "(forall ((x C)) (=> (Fails8 x) (ShouldDismiss x)))"
+  declarations:
+    "(declare-fun ShouldDismiss (C) Bool)": "the Court should dismiss x for failure to state a claim under Rule 8(a)(2) as construed by Twombly and Iqbal"
+}
+-- {"from": [5,6], "scheme": "Practical syllogism (relief follows from legal deficiency)"} --
+(7) [Dismiss Count VIII]: The Court should dismiss Count VIII for failure to state a claim for copyright infringement under Fed. R. Civ. P. 8(a)(2) as construed by Twombly/Iqbal.
+{
+  formula: "(ShouldDismiss cviii)"
+}
+
+// Grounds <Count VIII Fails to State a Claim> +> [Dismiss Count VIII]
+// (same statement: conclusion (7)).

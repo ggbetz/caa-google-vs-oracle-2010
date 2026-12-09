@@ -1,0 +1,152 @@
+---
+source: corpus/Oracle v. Google — Motion to Dismiss Count VIII (Dkt. 33).md
+---
+- kind: section
+  id: S-formal-apparatus
+  title: Formal apparatus
+  summary: Caption, case heading, motion title, hearing data, table of contents, table of authorities and the Notice of Motion. The motion requests dismissal of Count VIII under Rule 12(b)(6) or, in the alternative, a more definite statement under Rule 12(e), on the ground that Count VIII does not identify any specific infringing work, the manner of infringement, or the basis for vicarious/inducement/contributory claims.
+  regex: '^DONALD F\. ZIMMER, JR\. \(SBN 112279\)(?=[\s\S]*?Case No\.)'
+- kind: section
+  id: S-introduction
+  title: Introduction
+  summary: 'Frames the vagueness of Count VIII: Android is a publicly available open-source platform, yet Count VIII is "so vague and general" that Google cannot determine which portion of the platform is accused, how Google infringed the Asserted Copyrights, how users infringed, or how Google encouraged or induced third-party infringement. Closes with the irony argument that Oracle had full public access to all relevant facts and still pleaded in vague generalities.'
+  regex: '^### I\. Introduction'
+  children:
+    - kind: argument
+      id: A-vagueness-charge
+      labels: [Vagueness Charge]
+      supports: [C-vagueness-count-viii]
+      regex: 'Count VIII of Oracle''s Complaint seeks to assert.*?any acts of copyright infringement by any such other parties\.'
+      children:
+        - kind: claim
+          id: C-vagueness-count-viii
+          labels: [Vagueness of Count VIII]
+          regex: 'Count VIII of Oracle''s Complaint seeks to assert.*?any acts of copyright infringement by any such other parties\.'
+    - kind: argument
+      id: A-irony-argument
+      labels: [Irony Argument]
+      # supports C-dismiss-count-viii via the map's bridge arguments <Count VIII Fails to State a Claim> / <Inexcusable Pleading Failure> (no span; schema cannot express argument-mediated support)
+      regex: 'The deficiencies in Oracle''s copyright infringement claim are both striking and telling.*?substance of Oracle''s copyright claim\.'
+- kind: section
+  id: S-factual-background
+  title: Factual background
+  summary: Expository preamble to the factual background; Google concedes that the sufficiency of the pleading must be judged on the pleading itself, while presenting the Android facts as matters of public record fit for judicial notice.
+  regex: '^#### A\. Factual Background'
+  children:
+    - kind: section
+      id: S-android-platform
+      title: The Android Platform
+      summary: Historical evidence for Android's openness — OHA formed November 2007 (now 78 companies), releases under Apache Software License 2.0 in 2007/2008, version 2.2 with over 11 million lines of code and thousands of components (SDK, kernel, libraries, application framework, applications, Android Runtime), all source code and documentation publicly downloadable.
+      regex: '^##### 1\. The Android Platform'
+      children:
+        - kind: claim
+          id: C-android-open-source-platform
+          labels: [Android Open-Source Platform]
+          supports: [A-direct-claim-deficient, A-no-discovery-excuse, A-irony-argument, A-vagueness-charge]
+          regex: 'Android has undergone development.*?for download on the Android website\.'
+    - kind: section
+      id: S-dalvik-vm
+      title: The Dalvik Virtual Machine
+      summary: Expository background on the Dalvik VM, referenced in the Complaint but "not specifically accused" — virtual machines are a common technique (p-code, Python, Java); Dalvik is custom-built for mobile devices, independently developed by Google and the OHA, relies on the Linux kernel, and its class libraries incorporate a subset of Apache Harmony, a clean-room open-source Java implementation.
+      regex: '^##### 2\. The Dalvik Virtual Machine'
+      children:
+        - kind: claim
+          id: C-dalvik-not-accused
+          labels: [Dalvik Not Specifically Accused]
+          regex: 'One aspect of the Android Platform referenced.*?the "Dalvik VM"\)\. Compl\. at ¶ 12\.'
+    - kind: section
+      id: S-oracle-copyright-claim
+      title: Oracle's Copyright Claim
+      summary: Oracle bought Sun in January 2010 and owns the Java copyrights; the two registered Asserted Copyrights (Exhibit H) appear to relate to Sun materials open-sourced in 2006–2007. Quotes the operative paragraphs 39–40 and parses them into a direct-infringement theory (¶ 39) and a vicarious-liability theory (¶ 40), characterizing both as mere conclusory statements; no specific Google work or type of work is identified anywhere in Count VIII.
+      regex: "^##### 3\\. Oracle's Copyright Claim"
+      children:
+        - kind: claim
+          id: C-operative-allegations
+          labels: [Count VIII's Operative Allegations]
+          supports: [A-direct-claim-deficient, A-vicarious-claim-deficient, A-vagueness-charge]
+          regex: 'These paragraphs are mere conclusory statements.*?Oracle America''s copyrightable works\." Compl\. ¶ 40 \(emphasis added\)\.'
+- kind: section
+  id: S-fails-to-state-claim
+  title: Oracle fails to state a claim for copyright infringement
+  summary: Main argument for dismissal, resting on a two-step rule chain (general pleading standard, then the copyright-specific "how" requirement) applied to Oracle's direct and vicarious theories.
+  regex: '^#### B\. Oracle Fails To State A Claim For Copyright Infringement'
+  children:
+    - kind: section
+      id: S-pleading-standard
+      title: The applicable pleading requirements are well-settled
+      summary: Rule statement — Rule 8(a)(2) plus Twombly/Iqbal require factual matter making the claim plausible on its face; labels, conclusions and formulaic recitations of elements are insufficient; courts in this district, including this Court, apply this standard to copyright claims (Miller v. Facebook).
+      regex: '^##### 1\. The Applicable Pleading Requirements'
+      children:
+        - kind: argument
+          id: A-twombly-iqbal-pleading-standard
+          labels: [Twombly/Iqbal Pleading Standard]
+          supports: [A-how-pleading-requirement]
+          regex: 'The Federal Rules of Civil Procedure require.*?Mar\. 31, 2010\)\.'
+    - kind: section
+      id: S-how-pleading-requirement
+      title: Proper pleading of copyright infringement requires factual allegations describing the alleged infringement
+      summary: Rule instantiation for copyright — ownership plus violation of a § 106 exclusive right (A&M Records v. Napster); Miller and Cutler dismissed complaints lacking allegations of how infringement occurred; Rule Form 19 models pleading the copyrighted work, the infringing work, and how the infringement occurred.
+      regex: '^##### 2\. Proper Pleading of Copyright Infringement'
+      children:
+        - kind: argument
+          id: A-how-pleading-requirement
+          labels: [How-Pleading Requirement]
+          # supports A-direct-claim-deficient via the map's specialization argument <Direct-Theory Specialization of the How-Pleading Requirement> (no span; schema cannot express argument-mediated support)
+          regex: 'A claim of copyright infringement requires.*?which was copied largely from the plaintiff''s book\." \*Id\.\*'
+    - kind: section
+      id: S-direct-claim-deficient
+      title: Oracle's claim for copyright infringement is deficient
+      summary: Application branch 1 — Oracle's three direct allegations do not identify the type of work copied, whether whole works, portions or derivatives are copied, any specific Google work, or how infringement occurred — a bare recitation of § 106 elements under Iqbal; no allegation that any Google work is a copy of or substantially similar to the Sun/Oracle works (Form 19 test), compounded by Android's size and heterogeneity. Closes with the point that all Android materials are public, so Oracle cannot excuse vagueness by needing discovery (Rule 11(b)(3) good-faith evaluation).
+      regex: "^##### 3\\. Oracle's Claim For Copyright Infringement Is Deficient"
+      children:
+        - kind: argument
+          id: A-direct-claim-deficient
+          labels: [Direct Claim Deficient]
+          # supports C-dismiss-count-viii via the map's bridge arguments <Count VIII Fails to State a Claim> / <Inexcusable Pleading Failure> (no span; schema cannot express argument-mediated support)
+          regex: 'Oracle''s Complaint includes only three allegations.*?other types of materials, allegedly infringe\.'
+        - kind: argument
+          id: A-no-discovery-excuse
+          labels: [No Discovery Excuse]
+          # supports C-dismiss-count-viii via the map's bridge argument <Inexcusable Pleading Failure> (no span; schema cannot express argument-mediated support)
+          regex: 'There is no justification for Oracle''s failure.*?the accused works or acts\.'
+    - kind: section
+      id: S-vicarious-claim-deficient
+      title: Oracle's claim for vicarious copyright liability is also deficient
+      summary: Application branch 2 — vicarious liability requires pleading third-party infringement plus the defendant's knowledge and inducement (Perfect 10 v. Visa); Oracle alleges only that users "must obtain and use" Java portions, but obtaining and using are not § 106 exclusive rights; no third-party works, specific third-party acts, or acts of Google inducing them are identified.
+      regex: "^##### 4\\. Oracle's Claim For Vicarious"
+      children:
+        - kind: argument
+          id: A-vicarious-claim-deficient
+          labels: [Vicarious Claim Deficient]
+          # supports C-dismiss-count-viii via the map's bridge argument <Count VIII Fails to State a Claim> (no span; schema cannot express argument-mediated support)
+          regex: 'Oracle''s assertion of vicarious copyright liability.*?adequately state a claim for infringement\.'
+- kind: section
+  id: S-more-definite-statement
+  title: Google is entitled to a more definite statement
+  summary: Alternative main argument under Rule 12(e) — the Complaint is so vague Google cannot reasonably respond; Sega v. Accolade ordered specification of the particular works, the acts constituting infringement, and the dates; Oracle should at minimum identify the copied works/portions/derivatives and the infringing acts, and additionally the third-party acts and Google's alleged inducing acts.
+  regex: '^#### C\. Google Is Entitled To A More Definite Statement'
+  children:
+    - kind: argument
+      id: A-rule-12e-more-definite-statement
+      labels: [Rule 12(e) More Definite Statement]
+      supports: [C-more-definite-statement-alternative]
+      regex: 'If the Court declines to dismiss Count VIII.*?liable for any such alleged infringement\.'
+- kind: section
+  id: S-conclusion
+  title: Conclusion
+  summary: Recapitulates the vagueness of the allegations and renews the twofold request — dismiss Count VIII, or require a more definite statement. Includes the dated signature block of counsel.
+  regex: '^### III\. Conclusion'
+  children:
+    - kind: claim
+      id: C-dismiss-count-viii
+      labels: [Dismiss Count VIII]
+      regex: 'Accordingly, the Court should dismiss Count VIII of the Complaint,'
+    - kind: claim
+      id: C-more-definite-statement-alternative
+      labels: [More Definite Statement Alternative]
+      regex: 'or, in the alternative, should require Oracle to provide a more definite statement of its copyright claims\.'
+- kind: section
+  id: S-footnotes
+  title: Footnotes
+  summary: Supporting record citations (OHA, Apache license, judicial-notice materials, Exhibit H registrations, Android code modules); evidentiary apparatus without an independent argumentative line.
+  regex: '^\[\^1\]: \*See\* Android Timeline'

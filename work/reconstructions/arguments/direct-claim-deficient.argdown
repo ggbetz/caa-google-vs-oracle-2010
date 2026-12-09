@@ -1,0 +1,108 @@
+/*
+  Logical reconstruction: <Direct Claim Deficient>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  - (1) [Count VIII's Operative Allegations] is formalized as the conjunction of
+    the ¶ 39 (direct) and ¶ 40 (vicarious) allegation contents; the same formula
+    and declarations are reused in vicarious-claim-deficient.argdown and
+    vagueness-charge.argdown.
+  - (4) [Android Open-Source Platform] is the map claim; same statement and
+    formula in vagueness-charge.argdown, no-discovery-excuse.argdown and
+    irony-argument.argdown.
+  - The general count-level how-pleading rule is conclusion (8) of
+    how-pleading-requirement.argdown; this argument applies only its
+    direct-theory instance (10), since only the direct theory's deficiency is
+    established here — a count-level failure conclusion would equivocate on
+    RecitesOnly (Count VIII pleads two theories, l. 159–161).
+  - (11) [Direct Claim Fails] is the premise the bridge argument <Count VIII
+    Fails to State a Claim> consumes (count-viii-fails-to-state-a-claim.argdown).
+  Source: Dkt. 33, § B.3 (l. 177–194).
+  Notes:
+  - Confirms the provisional map edge [Android Open-Source Platform] → this
+    argument: the platform's size and heterogeneity feed premise (5), so the
+    pleading's bare "Google's Android infringes" identifies no accused part.
+  - The routed note on the undermine reading of <No Discovery Excuse>: the
+    "discovery is needed to identify the accused works" premise does no
+    inferential work here — the deficiency in (7)/(11) stands independently of
+    whether Oracle could cure it through discovery. It belongs to
+    <No Discovery Excuse>, where it rebuts that implicit justification.
+*/
+
+<Direct Claim Deficient> {implicit_premises: [5,8]}
+
+(1) [Count VIII's Operative Allegations]: Count VIII's operative paragraphs allege only that Google copied, prepared, published and distributed copyrighted works, portions or derivative works (¶ 39) and that users must obtain and use copyrightable Java portions while Google induced, caused or materially contributed to their infringement (¶ 40), without identifying any specific Google work or type of work.
+{
+  formula: "(and (and not_wtype not_wholepart not_specific not_how android_only) (and ou_alleged induce_alleged (not other_tp_conduct)))"
+  declarations:
+    "(declare-sort C 0)": "complaints and counts pleading claims for relief"
+    "(declare-const cviii C)": "Count VIII of Oracle's Complaint (Dkt. 1)"
+    "(declare-const not_wtype Bool)": "the direct allegations do not identify the type of copyrighted work allegedly copied"
+    "(declare-const not_wholepart Bool)": "the direct allegations do not specify whether entire works, portions or derivative works are at issue"
+    "(declare-const not_specific Bool)": "the direct allegations do not identify any specific Google work — or even the type of Google material — allegedly created by the infringement"
+    "(declare-const not_how Bool)": "the direct allegations provide no facts suggesting how the alleged infringement occurred"
+    "(declare-const android_only Bool)": "the direct allegations allege only that 'Google's Android' infringes Oracle America's copyrights in Java"
+    "(declare-const ou_alleged Bool)": "¶ 40 alleges that users of Android, including device manufacturers, must obtain and use copyrightable portions of the Java platform or works derived therefrom to manufacture and use functioning Android devices"
+    "(declare-const induce_alleged Bool)": "¶ 40 alleges that Google induced, caused and materially contributed to the infringing acts of others by encouraging, inducing, allowing and assisting others to use, copy and distribute Oracle America's copyrightable works"
+    "(declare-const other_tp_conduct Bool)": "Count VIII alleges conduct of third parties other than obtaining and using copyrightable portions of the Java platform"
+    "(declare-const part_identified Bool)": "the pleading identifies what part or parts of Android allegedly infringe"
+}
+-- {"from": [1], "scheme": "Extraction from the pleading"} --
+(2) [Direct Allegations]: The allegations of Count VIII relating to direct copyright infringement are only that Google "copied, prepared, published and distributed Oracle America's copyrighted work, portions thereof, or derivative works" (Compl. ¶ 39) and that "Google's Android infringes Oracle America's copyrights in Java and Google is not licensed to do so" (Compl. ¶ 39).
+{
+  formula: "(and not_wtype not_wholepart not_specific not_how android_only)"
+}
+-- {"from": [2], "scheme": "Reading of the pleading's content"} --
+(3) [No Identifying Facts Direct]: These direct allegations do not identify the type of copyrighted work allegedly copied, do not specify whether entire works, portions or derivative works are at issue, do not identify any specific Google work — or even the type of Google material — allegedly created by the infringement, and provide no facts suggesting how the alleged infringement occurred.
+{
+  formula: "(and not_wtype not_wholepart not_specific not_how)"
+}
+(4) [Android Open-Source Platform]: Android is a publicly available, open-source platform of over 11 million lines of code and thousands of components; the source code and documentation needed to implement its core features — the overwhelming majority of the Android source code and its supporting documentation — are publicly downloadable, the exceptions being peripheral to the core platform.
+{
+  formula: "android_open"
+  declarations:
+    "(declare-const android_open Bool)": "Android is a publicly available, open-source platform of over 11 million lines of code and thousands of components; the source code and documentation needed to implement its core features — the overwhelming majority of the Android source code and its supporting documentation — are publicly downloadable, the exceptions being peripheral to the core platform"
+}
+(5) A pleading that alleges only that "Google's Android" infringes — naming the platform but no component, work or portion of it — does not identify what part or parts of Android allegedly infringe. // presupposed by the whole–part reading of the bare "Google's Android infringes" allegation
+{
+  formula: "(=> (and android_only android_open) (not part_identified))"
+}
+-- {"from": [2,4,5], "scheme": "Whole–part inference (modus ponens)"} --
+(6) [No Indication Which Part]: Because the Complaint alleges only that "Google's Android" infringes, and Android comprises over 11 million lines of code and thousands of components of many kinds, the pleading gives no indication of what part or parts of Android allegedly infringe.
+{
+  formula: "(and android_only android_open (not part_identified))"
+}
+-- {"from": [3,6], "scheme": "Aggregation of deficiencies"} --
+(7) [Bare Recitation §106]: Count VIII's direct-infringement allegations plead nothing more than a rote recitation of the exclusive rights in 17 U.S.C. § 106 — they identify no specific infringing Google work, not even the type of Google material or of copyrighted work allegedly copied, and no facts as to how any infringement occurred.
+{
+  formula: "(and (not part_identified) not_wtype not_wholepart not_specific not_how)"
+}
+(8) Count VIII is a count of a complaint for copyright infringement, and direct-infringement allegations that plead nothing more than a rote recitation of the exclusive rights in 17 U.S.C. § 106 recite only the elements of the direct-infringement cause of action, without factual allegations identifying the works in which a valid copyright is claimed, the allegedly infringing work, and how the infringement occurred. // presupposed by the subsumption of the § 106 recitation under the how-pleading requirement
+{
+  formula: "(and (CP cviii) (=> (and (not part_identified) not_wtype not_wholepart not_specific not_how) (RecitesOnlyDirect cviii)))"
+  declarations:
+    "(declare-fun CP (C) Bool)": "x is a complaint for copyright infringement"
+    "(declare-fun RecitesOnlyDirect (C) Bool)": "x's direct-infringement allegations recite only the elements of the direct-infringement cause of action, without factual allegations identifying the works in which a valid copyright is claimed, the allegedly infringing work, and how the infringement occurred"
+}
+-- {"from": [7,8], "scheme": "Subsumption under the pleading standard (direct-theory instance)"} --
+(9) Count VIII is a count of a complaint for copyright infringement whose direct-infringement allegations recite only the elements of the direct-infringement cause of action.
+{
+  formula: "(and (CP cviii) (RecitesOnlyDirect cviii))"
+}
+(10) [How-Pleading Rule, Direct Theory]: A complaint for copyright infringement whose direct-infringement allegations recite only the elements of the direct-infringement cause of action, without factual allegations identifying the works in which a valid copyright is claimed, the allegedly infringing work, and how the infringement occurred, fails to state the direct-infringement claim under Rule 8(a)(2) as construed by Twombly and Iqbal. // direct-theory instance of the general how-pleading requirement (conclusion (8) of how-pleading-requirement.argdown)
+{
+  formula: "(forall ((x C)) (=> (and (CP x) (RecitesOnlyDirect x)) (FailsDirect x)))"
+  declarations:
+    "(declare-fun FailsDirect (C) Bool)": "x fails to state a claim for direct copyright infringement under Rule 8(a)(2) as construed by Twombly and Iqbal"
+}
+-- {"from": [9,10], "scheme": "Universal instantiation (rule application)"} --
+(11) [Direct Claim Fails]: Count VIII fails to state a claim for direct copyright infringement under Rule 8(a)(2) as construed by Twombly and Iqbal.
+{
+  formula: "(FailsDirect cviii)"
+}
+
+// Grounds [Count VIII's Operative Allegations] → <Direct Claim Deficient>
+// (same statement: premise (1)).
+// The edge <Direct Claim Deficient> +> [Dismiss Count VIII] is NOT grounded
+// here: (11) does not entail dismissal of the whole count, since Count VIII
+// also pleads the vicarious theory (see <Vicarious Claim Deficient>). The
+// two deficiency arguments jointly, not each alone, support dismissal — a
+// linked-support situation for the mapper to model.

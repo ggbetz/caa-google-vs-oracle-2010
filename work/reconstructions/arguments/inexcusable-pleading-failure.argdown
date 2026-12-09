@@ -1,0 +1,69 @@
+/*
+  Logical reconstruction: <Inexcusable Pleading Failure> (bridge argument).
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  M5: reconstructed and formalized as the mapping-device bridge feeding
+  [Dismiss Count VIII] along the inexcusability line. Mapping device like
+  <Count VIII Fails to State a Claim>, no annotated span of its own, so it
+  carries no annotation_ids.
+  Source: the plea's own summing-up (Dkt. 33, Conclusion, l. 212; irony framing
+  l. 114 "striking and telling"); premises are the conclusions of
+  <No Discovery Excuse> ([Discovery Excuse Unavailable], its (4)) and
+  <Irony Argument> ([Inexcusable Vagueness], its (5)).
+  Grounds the three map edges:
+  - <No Discovery Excuse> +> this argument: statement (1) is that argument's
+    conclusion (same statement, same title).
+  - <Irony Argument> +> this argument: statement (2) is that argument's
+    conclusion (same statement, same title).
+  - this argument +> [Dismiss Count VIII]: conclusion (8) is the claim
+    (same statement, same title).
+*/
+
+<Inexcusable Pleading Failure> {implicit_premises: [3,5,7]}
+
+(1) [Discovery Excuse Unavailable]: Oracle cannot excuse the vagueness of Count VIII by claiming that it needs discovery to identify the accused works or acts.
+{
+  formula: "disc_excuse_unavailable"
+  declarations:
+    "(declare-sort C 0)": "complaints and counts pleading claims for relief"
+    "(declare-const cviii C)": "Count VIII of Oracle's Complaint (Dkt. 1)"
+    "(declare-const disc_excuse_unavailable Bool)": "Oracle cannot excuse the vagueness of Count VIII by claiming that it needs discovery to identify the accused works or acts"
+}
+(2) [Inexcusable Vagueness]: Oracle's failure to plead sufficient facts in Count VIII is striking and telling — it is not attributable to any lack of access to the relevant facts, but to the inadequacy of the accusations themselves.
+{
+  formula: "not_lack_access"
+  declarations:
+    "(declare-const not_lack_access Bool)": "Oracle's failure to plead sufficient facts in Count VIII is striking and telling — it is not attributable to any lack of access to the relevant facts, but to the inadequacy of the accusations themselves"
+}
+(3) A pleading failure that is not attributable to a lack of access to the relevant facts, and that the pleader cannot excuse by claiming a need for discovery, is an inexcusable failure to meet even the minimum pleading standards. // presupposed by the inexcusability point ("striking and telling"; Conclusion, l. 212)
+{
+  formula: "(=> (and disc_excuse_unavailable not_lack_access) inexcusable_failure)"
+  declarations:
+    "(declare-const inexcusable_failure Bool)": "Oracle's failure to plead Count VIII with sufficient particularity is an inexcusable failure to meet even the minimum pleading standards"
+}
+-- {"from": [1,2,3], "scheme": "Aggregation of inexcusability grounds"} --
+(4) Oracle's failure to plead Count VIII with sufficient particularity is an inexcusable failure to meet even the minimum pleading standards.
+{
+  formula: "inexcusable_failure"
+}
+(5) If a pleader's failure to meet even the minimum pleading standards is inexcusable, the claim pleaded in the count is incurably deficient and the count fails to state a claim under Fed. R. Civ. P. 8(a)(2) as construed by Twombly and Iqbal. // presupposed by the "powerful evidence of an incurably deficient claim" point
+{
+  formula: "(=> inexcusable_failure (Fails8 cviii))"
+  declarations:
+    "(declare-fun Fails8 (C) Bool)": "x fails to state a claim under Rule 8(a)(2) as construed by Twombly and Iqbal"
+}
+-- {"from": [4,5], "scheme": "Modus ponens with normative bridge"} --
+(6) Count VIII fails to state a claim for copyright infringement under Fed. R. Civ. P. 8(a)(2) as construed by Twombly and Iqbal.
+{
+  formula: "(Fails8 cviii)"
+}
+(7) The Court should dismiss a count of a complaint that fails to state a claim under Rule 8(a)(2). // normative bridge, as in <Count VIII Fails to State a Claim>
+{
+  formula: "(forall ((x C)) (=> (Fails8 x) (ShouldDismiss x)))"
+  declarations:
+    "(declare-fun ShouldDismiss (C) Bool)": "the Court should dismiss x for failure to state a claim under Rule 8(a)(2) as construed by Twombly and Iqbal"
+}
+-- {"from": [6,7], "scheme": "Practical syllogism (relief follows from legal deficiency)"} --
+(8) [Dismiss Count VIII]: The Court should dismiss Count VIII for failure to state a claim for copyright infringement under Fed. R. Civ. P. 8(a)(2) as construed by Twombly/Iqbal.
+{
+  formula: "(ShouldDismiss cviii)"
+}

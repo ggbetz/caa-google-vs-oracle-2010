@@ -1,24 +1,212 @@
 /*
-  Argument map: central claims, argument gists, dialectical structure.
+  Argument map: claims, argument gists, dialectical structure.
   Owned by: mapper. Included from main.argdown.
   Reference example: method/examples/censorship/reconstructions/map.argdown
+
+  Interpretive decisions (working hypotheses, revisable):
+  - C.2 Dalvik: treated as a strategic defense theme (reading b), not purely
+    expository — mapped as the claim [Dalvik Not Specifically Accused]. The
+    former claim-to-claim support edge into [Vagueness of Count VIII] is not
+    an entailment (the Dalvik point bears only on the vagueness claim's first
+    conjunct), so the edge is removed; its dialectical content is preserved
+    as premise (4) of <Vagueness Charge> (same statement,
+    vagueness-charge.argdown), and the claim node is retained as context.
+  - Irony argument: mapped as an independent line, not merely rhetoric for
+    the no-discovery point; both are kept as separate nodes.
+  - Relief structure: Rule 12(e) relief treated as a genuine alternative with
+    its own argument (Sega), resting on the same vagueness facts.
+  - Google's two theories (direct ¶ 39, vicarious ¶ 40) are parsed as two
+    claims in one node [Count VIII's Operative Allegations]; inducement vs.
+    contributory distinction left open (corpus uses the terms loosely).
+  - Bridge argument <Count VIII Fails to State a Claim>: neither deficiency
+    argument alone entails that Count VIII fails to state a claim — the count
+    pleads both the direct and the vicarious theory — so the two deficiency
+    arguments jointly support this bridge argument, which in turn supports
+    [Dismiss Count VIII]. Mapping device, not derived from an annotated span,
+    so it carries no annotation_ids.
+  - Bridge argument <Inexcusable Pleading Failure>: the no-discovery and irony
+    conclusions do not entail dismissal; both bear on it through the same
+    inexcusability point, so a shared bridge argument carries them into
+    [Dismiss Count VIII]. Mapping device, no annotation_ids. Its normative
+    bridge premise — an inexcusable failure to meet even the minimum pleading
+    standards means the count fails to state a claim — strengthens the
+    corpus's "powerful evidence" phrasing into a deductive step; flagged in
+    its reconstruction (inexcusable-pleading-failure.argdown, premise (5)).
+  - Rule-specialization bridge <Direct-Theory Specialization of the
+    How-Pleading Requirement>: the general how-pleading rule does not entail
+    its direct-theory instance, so the support from <How-Pleading Requirement>
+    to <Direct Claim Deficient> runs through this specialization argument
+    (premise: the general requirement [Copyright How-Pleading Requirement];
+    conclusion: the direct-theory rule instance [How-Pleading Rule, Direct
+    Theory]). Mapping device, no annotation_ids; not yet reconstructed, so
+    its edges are unchecked until it is — shaped so same-statement grounding
+    can work then ((8) of how-pleading-requirement.argdown as its premise,
+    (10) of direct-claim-deficient.argdown as its conclusion). The vicarious
+    side is unaffected: its element-omission rule comes from Perfect 10, not
+    the how-pleading chain.
 */
 
 /* TAGGING POLICY (mapper; argdown-mapping.md [MAP-TAGGING])
-   Colour by: profile default (spec front matter `profile`)
-   Colour tags: (set when sketching the map)
+   Colour by: side on the key issue — which central claim the node ultimately
+   supports (profile: systematic)
+   Colour tags: #dismiss, #mds
+   The vagueness claim and <Vagueness Charge> are tagged #mds: they feed the
+   more-definite-statement line directly and dismissal only indirectly.
 */
 
 /*******************************/
 /***      Central Claims     ***/
 /*******************************/
 
-[Stub]: This map has not been initialized yet — replace this placeholder with the project's central claims, argument gists, and argument map, following method/examples/censorship/reconstructions/map.argdown. {isInMap: false}
+[Dismiss Count VIII]: The Court should dismiss Count VIII for failure to state a claim for copyright infringement under Fed. R. Civ. P. 8(a)(2) as construed by Twombly/Iqbal. #dismiss
+{
+  annotation_ids:
+    work/annotations/Oracle v. Google — Motion to Dismiss Count VIII (Dkt. 33).yml:
+      - "C-dismiss-count-viii"
+}
+
+[More Definite Statement Alternative]: If the Court does not dismiss Count VIII, it should order Oracle to file a more definite statement under Fed. R. Civ. P. 12(e). #mds
+{
+  annotation_ids:
+    work/annotations/Oracle v. Google — Motion to Dismiss Count VIII (Dkt. 33).yml:
+      - "C-more-definite-statement-alternative"
+}
+
+/*******************************/
+/***        Claims           ***/
+/*******************************/
+
+[Vagueness of Count VIII]: Count VIII is so vague and general that Google cannot determine from the Complaint which portion or portions of the Android platform are the subject of the copyright infringement claim, how Google allegedly infringed the Asserted Copyrights, how any users of the Android platform may have allegedly infringed the Asserted Copyrights, or how Google allegedly encouraged, induced, caused or materially contributed to any acts of copyright infringement by any such other parties. #mds
+{
+  annotation_ids:
+    work/annotations/Oracle v. Google — Motion to Dismiss Count VIII (Dkt. 33).yml:
+      - "C-vagueness-count-viii"
+}
+
+[Count VIII's Operative Allegations]: Count VIII's operative paragraphs allege only that Google copied, prepared, published and distributed copyrighted works, portions or derivative works (¶ 39) and that users must obtain and use copyrightable Java portions while Google induced, caused or materially contributed to their infringement (¶ 40), without identifying any specific Google work or type of work.
+{
+  annotation_ids:
+    work/annotations/Oracle v. Google — Motion to Dismiss Count VIII (Dkt. 33).yml:
+      - "C-operative-allegations"
+}
+
+[Android Open-Source Platform]: Android is a publicly available, open-source platform of over 11 million lines of code and thousands of components; the source code and documentation needed to implement its core features — the overwhelming majority of the Android source code and its supporting documentation — are publicly downloadable, the exceptions being peripheral to the core platform.
+{
+  annotation_ids:
+    work/annotations/Oracle v. Google — Motion to Dismiss Count VIII (Dkt. 33).yml:
+      - "C-android-open-source-platform"
+}
+
+[Dalvik Not Specifically Accused]: The Complaint ¶ 12 references the Dalvik VM but does not specifically accuse it of infringing the Asserted Copyrights.
+{
+  annotation_ids:
+    work/annotations/Oracle v. Google — Motion to Dismiss Count VIII (Dkt. 33).yml:
+      - "C-dalvik-not-accused"
+}
 
 /*******************************/
 /***     Argument Gists      ***/
 /*******************************/
 
+<Twombly/Iqbal Pleading Standard>: Because Rule 8(a)(2) as construed by Twombly and Iqbal requires factual matter making a claim plausible on its face and mere labels, conclusions and formulaic recitations of elements are insufficient, a complaint pleaded only in legal conclusions fails to state a claim. #dismiss
+{
+  annotation_ids:
+    work/annotations/Oracle v. Google — Motion to Dismiss Count VIII (Dkt. 33).yml:
+      - "A-twombly-iqbal-pleading-standard"
+}
+
+<How-Pleading Requirement>: Because proper pleading of copyright infringement requires factual allegations of ownership, of the infringing work and of how the infringement occurred, a complaint that recites only the elements of infringement fails to state a claim. #dismiss
+{
+  annotation_ids:
+    work/annotations/Oracle v. Google — Motion to Dismiss Count VIII (Dkt. 33).yml:
+      - "A-how-pleading-requirement"
+}
+
+<Direct Claim Deficient>: Because Count VIII does not identify the type of copyrighted work copied, whether whole works, portions or derivatives are at issue, any specific Google work, or how Google infringed, Oracle's direct-infringement claim is a bare recitation of § 106 elements and fails to state a claim. #dismiss
+{
+  annotation_ids:
+    work/annotations/Oracle v. Google — Motion to Dismiss Count VIII (Dkt. 33).yml:
+      - "A-direct-claim-deficient"
+}
+
+<Vicarious Claim Deficient>: Because Count VIII alleges only that users must "obtain and use" copyrightable Java portions, while obtaining and using are not § 106 exclusive rights, and identifies no third-party works, third-party acts or acts of Google inducing them, Oracle's vicarious-liability claim fails to state a claim. #dismiss
+{
+  annotation_ids:
+    work/annotations/Oracle v. Google — Motion to Dismiss Count VIII (Dkt. 33).yml:
+      - "A-vicarious-claim-deficient"
+}
+
+<No Discovery Excuse>: Because all Android materials are publicly available, Oracle cannot justify the vagueness of Count VIII by a need for discovery. #dismiss
+{
+  annotation_ids:
+    work/annotations/Oracle v. Google — Motion to Dismiss Count VIII (Dkt. 33).yml:
+      - "A-no-discovery-excuse"
+}
+
+<Irony Argument>: Because Android is fully public, Oracle had every relevant fact available before filing, yet pleaded in vague generalities. #dismiss
+{
+  annotation_ids:
+    work/annotations/Oracle v. Google — Motion to Dismiss Count VIII (Dkt. 33).yml:
+      - "A-irony-argument"
+}
+
+<Vagueness Charge>: Because Count VIII accuses only an unidentified portion of the Android platform, does not specifically accuse the Dalvik VM — the component of the platform it references — and its operative paragraphs allege only generic copying and generic user conduct, Count VIII is so vague and general that Google cannot determine from the Complaint which portion or portions of the Android platform are the subject of the copyright infringement claim, how Google allegedly infringed the Asserted Copyrights, how any users of the Android platform may have allegedly infringed the Asserted Copyrights, or how Google allegedly encouraged, induced, caused or materially contributed to any acts of copyright infringement by any such other parties. #mds
+{
+  annotation_ids:
+    work/annotations/Oracle v. Google — Motion to Dismiss Count VIII (Dkt. 33).yml:
+      - "A-vagueness-charge"
+}
+
+/* Grounded (vagueness-charge.argdown): [Count VIII's Operative Allegations]
+   and [Android Open-Source Platform] are the same statements as premises (3)
+   and (2); the conclusion is the same statement as [Vagueness of Count VIII]
+   ((6) there). Premise (4) is [Dalvik Not Specifically Accused] (same
+   statement), feeding the aggregation in (5). */
+
+<Inexcusable Pleading Failure>: Because Oracle had every relevant fact available to it before filing this lawsuit, its failure to plead Count VIII with sufficient particularity is inexcusable, and an inexcusable failure to meet even the minimum pleading standards means the count fails to state a claim under Fed. R. Civ. P. 8(a)(2) as construed by Twombly and Iqbal, so the Court should dismiss Count VIII. #dismiss
+
+<Rule 12(e) More Definite Statement>: Because Count VIII is so vague or ambiguous that Google cannot reasonably prepare a responsive pleading, and Sega v. Accolade ordered specification of the particular works, the infringing acts and the dates, the Court should order a more definite statement covering the copied works, the infringing acts and the alleged third-party and inducing acts. #mds
+{
+  annotation_ids:
+    work/annotations/Oracle v. Google — Motion to Dismiss Count VIII (Dkt. 33).yml:
+      - "A-rule-12e-more-definite-statement"
+}
+
+<Count VIII Fails to State a Claim>: Because Count VIII fails to state a claim for direct copyright infringement and fails to state a claim for vicarious copyright liability, Count VIII fails to state a claim under Fed. R. Civ. P. 8(a)(2) as construed by Twombly and Iqbal. #dismiss
+
+<Direct-Theory Specialization of the How-Pleading Requirement>: Because the general copyright how-pleading requirement applies to the direct-infringement theory, a complaint for copyright infringement whose direct-infringement allegations recite only the elements of the direct-infringement cause of action, without factual allegations identifying the works in which a valid copyright is claimed, the allegedly infringing work, and how the infringement occurred, fails to state the direct-infringement claim under Rule 8(a)(2) as construed by Twombly and Iqbal. #dismiss
+
 /*******************************/
 /***      Argument Map       ***/
 /*******************************/
+
+[Dismiss Count VIII]
+  <+ <Count VIII Fails to State a Claim>
+  <+ <Inexcusable Pleading Failure> // bridge argument for the inexcusability line
+    <+ <No Discovery Excuse> // indirect support: rebuts Oracle's implicit discovery-based justification of the vague pleading
+      <+ [Android Open-Source Platform]
+    <+ <Irony Argument> // indirect support: the reductio is rhetorical-cum-probabilistic, not deductive (irony-argument.argdown note)
+      <+ [Android Open-Source Platform]
+
+<Count VIII Fails to State a Claim>
+  <+ <Direct Claim Deficient>
+    <+ <Direct-Theory Specialization of the How-Pleading Requirement> // rule-specialization bridge: the general rule does not entail its direct-theory instance
+      <+ <How-Pleading Requirement>
+        <+ <Twombly/Iqbal Pleading Standard>
+    <+ [Count VIII's Operative Allegations] // grounded: same statement as premise (1) of the reconstruction
+    <+ [Android Open-Source Platform] // grounded: same statement as premise (4); feeds premise (5), "No Indication Which Part"
+  <+ <Vicarious Claim Deficient>
+    <+ [Count VIII's Operative Allegations]
+
+[More Definite Statement Alternative]
+  <+ <Rule 12(e) More Definite Statement>
+    <+ [Vagueness of Count VIII]
+      <+ <Vagueness Charge> // grounded (vagueness-charge.argdown): premises (2),(3) are the same statements as the two feeders; conclusion (6) is this claim
+        <+ [Count VIII's Operative Allegations]
+        <+ [Android Open-Source Platform]
+
+// Governance note (R5 margin): if a fine-grained "select" non-root-adjacent
+// argument later exposes inner dialectical steps, the map must get finer
+// there — e.g. [Direct Claim Deficient] may need to split into its four
+// distinct deficiency points (type of work, whole/part/derivative, specific
+// Google work, how of infringement) when reconstructed.

@@ -1,0 +1,25 @@
+/*
+  Logical reconstruction: <No Discovery Excuse>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source: Dkt. 33, l. 194 (end of § B.3); annotation span A-no-discovery-excuse.
+  Note:
+  - Dialectical function: rebuttal of Oracle's implicit justification of the
+    vague pleading ("discovery is needed to identify the accused works or
+    acts"). Per the routed note in direct-claim-deficient.argdown, that
+    justificatory premise does no work inside <Direct Claim Deficient> and
+    belongs here.
+*/
+
+<No Discovery Excuse> {implicit_premises: [2,3]}
+
+(1) [Android Open-Source Platform]: Android is a publicly available, open-source platform of over 11 million lines of code and thousands of components; the source code and documentation needed to implement its core features — the overwhelming majority of the Android source code and its supporting documentation — are publicly downloadable, the exceptions being peripheral to the core platform.
+(2) Every fact Oracle could require to identify the accused works or acts — and thus to properly plead copyright infringement — was contained in the publicly available Android materials and was available to Oracle before it filed this lawsuit. // presupposed by the Rule 11 good-faith-evaluation point
+(3) A pleader cannot excuse a vague pleading by claiming that it needs discovery with respect to facts that were already available to it before filing. // Rule 11(b)(3) good-faith evaluation of the merits
+-- {"from": [1,2,3], "scheme": "Subsumption under the discovery-excuse rule"} --
+(4) [Discovery Excuse Unavailable]: Oracle cannot excuse the vagueness of Count VIII by claiming that it needs discovery to identify the accused works or acts.
+
+// Grounds <No Discovery Excuse> +> <Inexcusable Pleading Failure>
+// (same statement: premise (1) of the bridge reconstruction,
+// inexcusable-pleading-failure.argdown). Title [Discovery Excuse Unavailable]
+// coined in M5 for the bridge premise; deliberately NOT [No Discovery Excuse]
+// (label collision with the argument node).
